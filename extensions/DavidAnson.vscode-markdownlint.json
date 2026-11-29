@@ -12,17 +12,6 @@
     "license": "MIT",
     "homepage": "https://github.com/DavidAnson/vscode-markdownlint",
     "readme": "# markdownlint\n\nMarkdown linting and style checking: violations in Problems and as you type, quick fixes, fix on save and a task that lints the whole workspace. The linter is bundled, nothing else to install.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
-    "support": {
-        "level": "partial",
-        "works": [
-            "Diagnostics in Problems and in the editor, while typing",
-            "Quick fixes, Format Document, fix on save and the fix all command",
-            "Lint Workspace task, focus mode, toggling linting and live reload of the config file"
-        ],
-        "limits": [
-            "The extension's snippets (markdownlint-disable comments) are not offered: Diode does not load extension snippets yet"
-        ]
-    },
     "versions": [
         {
             "version": "0.62.1",
