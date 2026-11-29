@@ -1169,10 +1169,11 @@
                     "Completion of components, their props and events, with the import of the component; hover",
                     "Go to definition, implementation and type definition and references across .svelte and .ts files; rename of props across .svelte files",
                     "Inlay hints and the references code lens by the TypeScript settings, outline and workspace symbols, occurrences, call hierarchy and linked editing of a paired tag",
-                    "Show Compiled Code, Extract Component and Restart Language Server from the command palette"
+                    "Show Compiled Code, Extract Component and Restart Language Server from the command palette",
+                    "With svelte.enable-ts-plugin, .ts files see the props of the Svelte components they import, go to definition leads into .svelte files, and a rename of a prop in a .ts file reaches .svelte files"
                 ],
                 "limits": [
-                    "The TypeScript plugin is not loaded: .ts and .js files do not see the props of the Svelte components they import, and a rename in a .ts file does not reach .svelte files",
+                    "The TypeScript plugin turned on after TypeScript has loaded the project with it off sees the .svelte imports resolved before only after a restart of Diode, as VS Code needs a restart of the TS server",
                     "The extension's snippets are not offered: Diode does not load extension snippets yet"
                 ]
             },
