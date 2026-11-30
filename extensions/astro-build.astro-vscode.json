@@ -1,0 +1,48 @@
+{
+    "schemaVersion": 1,
+    "id": "astro-build.astro-vscode",
+    "publisher": "astro-build",
+    "name": "astro-vscode",
+    "displayName": "Astro",
+    "description": "Language support for Astro",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Formatters", "Linters"],
+    "tags": ["astro", "node", "typescript", "javascript", "react", "vue", "svelte", "Static site generator"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Highlighting of `.astro` files: the frontmatter, the template and the `<style>` and `<script>` blocks",
+            "TypeScript diagnostics of the frontmatter and the template: an undercurl and a line in the Problems panel",
+            "Completion of HTML tags and attributes, of imported components and their props, and of CSS in `<style>`; a closing tag after `>`",
+            "Hover and go to definition (F12) on imported components and on TypeScript symbols, across `.astro` and `.ts` files",
+            "Formatting of `.astro` files with the bundled Prettier plugin; the extension's page and component snippets",
+            "The TypeScript plugin of the extension in the built-in TypeScript: `.ts` files import `.astro` components with their types",
+            "Astro: Find File References, Select TypeScript Version, Reload Projects and Open tsconfig from the command palette"
+        ],
+        "limits": [
+            "Needs Diode 0.21.1 or newer: older versions do not ship TypeScript where the extension looks for it, and it fails to activate",
+            "Dropping a file into the editor does not insert an import: Diode has no drag and drop into the editor"
+        ]
+    },
+    "repository": "https://github.com/withastro/astro",
+    "license": "MIT",
+    "homepage": "https://github.com/withastro/astro/tree/main/packages/language-tools/vscode",
+    "readme": "# Astro\n\nLanguage support for [Astro](https://astro.build) from the Astro team: highlighting, TypeScript diagnostics, completion, hover and go to definition in `.astro` files, formatting with the bundled Prettier plugin, and a TypeScript plugin that lets `.ts` files import `.astro` components. The language server and TypeScript run inside the extension, nothing else to install.\n\nRequirements:\n\n- **Diode 0.21.1 or newer.** The extension takes TypeScript from the editor's install directory; older Diode binaries do not ship it there, and the extension fails to activate.\n- **An Astro project**: the extension activates in a folder with `astro.config.*` (or when an `.astro` file opens).\n- **`astro` installed in the project** (`npm install astro`) for the full experience: the types of `Astro.props` and the built-in components come from it. Without it the language server shows a warning `Couldn't find Astro in workspace`, and the rest still works, exactly as in VS Code.\n\nKnown behavior:\n\n- **Astro: Find File References** shows its results in the Locations panel. Like in VS Code, it sets `references.preferredLocation` in the workspace settings for the time of the command and then puts the old value back.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "2.17.5",
+            "engines": {
+                "vscode": "^1.101.0",
+                "diode": ">=0.21.1"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/astro-build/astro-vscode/2.17.5/file/astro-build.astro-vscode-2.17.5.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "12de3d28ded95a0dd15daa9c3094eb7f1de4a9365b9ec55af101617391508e74",
+            "size": 7638687,
+            "publishedAt": "2026-11-18T17:35:22.681358Z"
+        }
+    ]
+}
