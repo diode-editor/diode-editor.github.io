@@ -1,0 +1,127 @@
+{
+    "schemaVersion": 1,
+    "id": "meta.pyrefly",
+    "publisher": "meta",
+    "name": "pyrefly",
+    "displayName": "Pyrefly - Python Language Tooling",
+    "description": "Python autocomplete, typechecking, code navigation and more! Powered by Pyrefly, an open-source language server",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Linters", "Other"],
+    "tags": ["multi-root ready", "python", "type", "typecheck", "typehint", "completion", "lint"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Type errors from the bundled native Pyrefly server as an undercurl, in the hover and in the Problems panel (with a pyrefly.toml, see the readme)",
+            "Hover with signatures and docstrings, also for functions from other files of the project",
+            "Go to definition (F12) into project files and into the standard library",
+            "Completion of module members (os.pa → path) and semantic highlighting",
+            "Overrides / Implemented by code lenses that jump to the other method",
+            "Pyrefly: Restart Pyrefly Client from the command palette; logs in Output → Pyrefly language server"
+        ],
+        "limits": [
+            "No Jupyter notebooks: Diode has no notebook editor, so the notebook support of the extension stays idle"
+        ]
+    },
+    "repository": "https://github.com/pyrefly-org/pyrefly",
+    "license": "MIT",
+    "homepage": "https://pyrefly.org",
+    "readme": "# Pyrefly\n\nFast Python type checking and language features powered by the bundled native Pyrefly language server: type errors as you type (in the editor and in Problems), hover with signatures and docstrings, go to definition (project files and the standard library), completion, semantic highlighting, and the \"Overrides\" / \"Implemented by\" code lenses. No Python interpreter and no other extension required.\n\nRequirements:\n\n- **A Pyrefly configuration turns on type errors.** Without a `pyrefly.toml` (or `[tool.pyrefly]` in `pyproject.toml`) Pyrefly uses its `basic` preset: parse errors and a few high-confidence checks only, so `x: int = \"a\"` is not flagged. Run `pyrefly init` or add an empty `pyrefly.toml`, or pick a preset with `python.pyrefly.typeCheckingMode`. The same holds in VS Code.\n- Python environment detection needs the Python extension (`ms-python.python`); without it Pyrefly shows an offer to install it and runs its bundled binary.\n\nKnown behavior:\n\n- Next to `detachhead.basedpyright` every type error is reported twice (Pyrefly and basedpyright). Pyrefly's defaults turn off basedpyright's hover and completion, not its diagnostics: keep one type checker, or set `python.pyrefly.disableTypeErrors: true` to keep basedpyright's.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode. The extension ships platform-specific builds with the native pyrefly binary inside; the registry entry carries one artifact per platform.\n",
+    "versions": [
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/linux-x64/1.5.0/file/meta.pyrefly-1.5.0@linux-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "fd841118f4388ce931abc21396871db159262f20c4c078cb6648f4b297db1ce5",
+            "targetPlatform": "linux-x64",
+            "size": 17867059,
+            "publishedAt": "2026-11-19T01:27:17.460Z"
+        },
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/linux-arm64/1.5.0/file/meta.pyrefly-1.5.0@linux-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "e120bca97c5316d30f68604e88515133597b62c8f29aefa0d869803ff0c449c7",
+            "targetPlatform": "linux-arm64",
+            "size": 16613891,
+            "publishedAt": "2026-11-19T01:27:18.227Z"
+        },
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/darwin-x64/1.5.0/file/meta.pyrefly-1.5.0@darwin-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "b27e50c7233016a5e7360283695b5c7a06a267dcf7e048009a6752dfc167e37c",
+            "targetPlatform": "darwin-x64",
+            "size": 16747782,
+            "publishedAt": "2026-11-19T01:27:17.673Z"
+        },
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/darwin-arm64/1.5.0/file/meta.pyrefly-1.5.0@darwin-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "b192d1bef91d4375ff510c93246bcd1c75f056057f3d54d7cb9b9227afaecd5f",
+            "targetPlatform": "darwin-arm64",
+            "size": 16175948,
+            "publishedAt": "2026-11-19T01:27:17.823Z"
+        },
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/win32-x64/1.5.0/file/meta.pyrefly-1.5.0@win32-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "c3984ddea795c051f3772ac8eed96201db4974cc0b4d1e945f332b22712cec30",
+            "targetPlatform": "win32-x64",
+            "size": 16510568,
+            "publishedAt": "2026-11-19T01:27:18.706Z"
+        },
+        {
+            "version": "1.5.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.103.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/meta/pyrefly/win32-arm64/1.5.0/file/meta.pyrefly-1.5.0@win32-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "6f6b88a97f33763ceef4f2a18850582d17ffa8f0d4f24ecb100f5130c2599159",
+            "targetPlatform": "win32-arm64",
+            "size": 16026535,
+            "publishedAt": "2026-11-19T01:27:17.932Z"
+        }
+    ]
+}
