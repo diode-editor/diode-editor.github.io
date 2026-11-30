@@ -1,0 +1,39 @@
+{
+    "schemaVersion": 1,
+    "id": "GraphQL.vscode-graphql-syntax",
+    "publisher": "GraphQL",
+    "name": "vscode-graphql-syntax",
+    "displayName": "GraphQL: Syntax Highlighting",
+    "description": "Adds syntax highlighting support for .graphql & embedded support for javascript, typescript, vue, markdown, python, php, reason, ocaml and rescript",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Highlighting of `.graphql`, `.gql` and `.graphqls` files",
+            "Highlighting of GraphQL embedded in `gql`/`graphql` template literals in TypeScript and JavaScript"
+        ]
+    },
+    "repository": "https://github.com/graphql/graphiql",
+    "license": "MIT",
+    "homepage": "https://github.com/graphql/graphiql/blob/main/packages/vscode-graphql-syntax/README.md",
+    "readme": "# GraphQL: Syntax Highlighting\n\nA grammar-only extension: the GraphQL language (`.graphql`, `.gql`, `.graphqls`) with its TextMate grammar, plus injections that highlight GraphQL embedded in JavaScript, TypeScript, Vue, Svelte, Astro, Markdown, Python, PHP, Scala, ReasonML, OCaml and ReScript. It has no code and needs nothing else.\n\nFor validation, completion, hover and go to definition install **GraphQL: Language Feature Support** (`GraphQL.vscode-graphql`), which brings this extension along as a dependency.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.3.13",
+            "engines": {
+                "vscode": "^1.63.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/GraphQL/vscode-graphql-syntax/1.3.13/file/GraphQL.vscode-graphql-syntax-1.3.13.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "8468aa76447520d2dfdbd28bad99b16c55082cef1b034a608c02d0cec91b9f64",
+            "size": 26166,
+            "publishedAt": "2026-09-09T14:28:24.071Z"
+        }
+    ]
+}

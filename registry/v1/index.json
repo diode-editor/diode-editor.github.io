@@ -155,6 +155,67 @@
             }
         },
         {
+            "id": "GraphQL.vscode-graphql",
+            "publisher": "GraphQL",
+            "name": "vscode-graphql",
+            "displayName": "GraphQL: Language Feature Support",
+            "description": "GraphQL LSP extension that adds autocompletion, validation, go to definition, hover, outline and more.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters",
+                "Other"
+            ],
+            "tags": [
+                "graphql",
+                "lsp",
+                "graph"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Diagnostics against the schema from `graphql-config`: an unknown field is an undercurl and a line in the Problems panel",
+                    "Completion of fields by the schema, in `.graphql` files and in `gql` template literals in TypeScript and JavaScript",
+                    "Hover on a field with its type and description",
+                    "Go to definition (F12) from a query into the schema file",
+                    "Syntax highlighting of `.graphql` and of embedded `gql` templates, from the GraphQL: Syntax Highlighting dependency, which is installed with it"
+                ],
+                "limits": [
+                    "Needs a `graphql-config` file (`.graphqlrc.yml`, `graphql.config.*` or a `graphql` key in `package.json`) with `schema` and `documents`: without it only highlighting works, as in VS Code"
+                ]
+            },
+            "latest": {
+                "version": "1.0.1",
+                "engines": {
+                    "vscode": "^1.63.0"
+                }
+            }
+        },
+        {
+            "id": "GraphQL.vscode-graphql-syntax",
+            "publisher": "GraphQL",
+            "name": "vscode-graphql-syntax",
+            "displayName": "GraphQL: Syntax Highlighting",
+            "description": "Adds syntax highlighting support for .graphql & embedded support for javascript, typescript, vue, markdown, python, php, reason, ocaml and rescript",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Highlighting of `.graphql`, `.gql` and `.graphqls` files",
+                    "Highlighting of GraphQL embedded in `gql`/`graphql` template literals in TypeScript and JavaScript"
+                ]
+            },
+            "latest": {
+                "version": "1.3.13",
+                "engines": {
+                    "vscode": "^1.63.0"
+                }
+            }
+        },
+        {
             "id": "Gruntfuggly.todo-tree",
             "publisher": "Gruntfuggly",
             "name": "todo-tree",
