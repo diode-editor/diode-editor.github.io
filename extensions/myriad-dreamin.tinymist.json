@@ -1,0 +1,129 @@
+{
+    "schemaVersion": 1,
+    "id": "myriad-dreamin.tinymist",
+    "publisher": "myriad-dreamin",
+    "name": "tinymist",
+    "displayName": "Tinymist Typst",
+    "description": "An integrated language service for Typst",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Debuggers", "Formatters"],
+    "tags": ["typst", "lsp", "language-server"],
+    "support": {
+        "level": "partial",
+        "works": [
+            "Highlighting of `.typ` files with the server's semantic tokens: headings, *strong* and _emphasis_ markup, functions, parameters and keywords",
+            "Syntax and compile errors as you type: an undercurl and a line in the Problems panel",
+            "Completion of functions and parameters (#tab → table) and hover with their signatures and documentation",
+            "Go to definition, Format Document (typstyle) and the Profile / Export / PDF code lenses",
+            "Typst: Export the Opened File as PDF writes the `.pdf` next to the source file; other export formats from Typst: Export the Opened File as Specified Format",
+            "The Tinymist activity bar: Tool, Package and Label trees"
+        ],
+        "limits": [
+            "Needs Diode 0.21.1 or newer: older versions fail to activate the extension",
+            "No live preview: Typst Preview, the Symbol and Content views, the template gallery, the font view and the profiling reports are webviews, which Diode does not have. Export to PDF or PNG and open the file in a viewer instead",
+            "Pasting or dropping an image into the editor inserts nothing special: Diode has no drag and drop and pastes plain text"
+        ]
+    },
+    "repository": "https://github.com/Myriad-Dreamin/tinymist",
+    "license": "Apache-2.0",
+    "homepage": "https://myriad-dreamin.github.io/tinymist/",
+    "readme": "# Tinymist Typst\n\nAn integrated language service for [Typst](https://typst.app): semantic highlighting, diagnostics as you type, completion, hover with documentation, go to definition, formatting with typstyle and export to PDF, PNG, SVG and other formats. The `tinymist` language server, the Typst compiler and the formatter ship inside the extension as a native binary for each platform, nothing else to install.\n\nRequirements:\n\n- **Diode 0.21.1 or newer.** Older Diode binaries fail to activate the extension.\n- **Packages and fonts.** `@preview` packages are downloaded on first use, so an import of a package needs network access once. Fonts come from the system and from `tinymist.fontPaths`.\n\nKnown behavior:\n\n- **No live preview.** Typst Preview and the side views that render the document (Symbol, Content) are webviews, which a terminal editor does not have; the Preview code lens and command do nothing visible. Run **Typst: Export the Opened File as PDF** (or the PDF code lens) and keep the file open in a PDF viewer that reloads on change. Set `tinymist.exportPdf` to `onSave` or `onType` to re-export automatically.\n- **The Outline view** of the Tinymist sidebar is fed by the preview and stays empty without one.\n- Diagnostics are reported for the file being compiled: the active `.typ` file, or the one set with **Typst: Pin the Main File to the Currently Open Document**.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode. The extension ships platform-specific builds with the native tinymist binary inside; the registry entry carries one artifact per platform.\n",
+    "versions": [
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/linux-x64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@linux-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "9c7f5e092e86472a480d9fab866adcb261d7a396ece1f2ddf780db8d70705927",
+            "targetPlatform": "linux-x64",
+            "size": 35394632,
+            "publishedAt": "2026-11-03T07:19:04.135602Z"
+        },
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/linux-arm64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@linux-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "c281fce684be2058537d9108672d9f5308a8eeb9f5103cb1e88032da70e5c334",
+            "targetPlatform": "linux-arm64",
+            "size": 32810797,
+            "publishedAt": "2026-11-03T07:19:03.376961Z"
+        },
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/darwin-x64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@darwin-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "d15c32dd215610a4aba5d4d7be5a0ab91b0333332d1d54713a4c1036f50b5a71",
+            "targetPlatform": "darwin-x64",
+            "size": 34769760,
+            "publishedAt": "2026-11-03T07:19:04.507787Z"
+        },
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/darwin-arm64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@darwin-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "ac4e378fd3aa26bd59d67084658dddf7df5eed7a886fba46dd4dcf0c7a53843c",
+            "targetPlatform": "darwin-arm64",
+            "size": 33340236,
+            "publishedAt": "2026-11-03T07:19:42.247449Z"
+        },
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/win32-x64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@win32-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "1b8864d4f2d21f0fede114fa7e8c84bd4b7b3d959dae28dc8800be9941de3363",
+            "targetPlatform": "win32-x64",
+            "size": 32482523,
+            "publishedAt": "2026-11-03T07:19:03.898495Z"
+        },
+        {
+            "version": "0.15.12",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.97.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/myriad-dreamin/tinymist/win32-arm64/0.15.12/file/myriad-dreamin.tinymist-0.15.12@win32-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "7a2af625c7dfb35e2a421b44d139249cd43072abb2da2eef2478311a3dc37f22",
+            "targetPlatform": "win32-arm64",
+            "size": 31253196,
+            "publishedAt": "2026-11-03T07:19:03.376041Z"
+        }
+    ]
+}
