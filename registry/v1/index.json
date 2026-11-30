@@ -1182,6 +1182,54 @@
             }
         },
         {
+            "id": "redhat.vscode-xml",
+            "publisher": "redhat",
+            "name": "vscode-xml",
+            "displayName": "XML",
+            "description": "XML Language Support by Red Hat",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters",
+                "Formatters",
+                "Snippets"
+            ],
+            "tags": [
+                "xml",
+                "xsl",
+                "xsd",
+                "dtd",
+                "RelaxNG",
+                "rng",
+                "rnc",
+                "TEI",
+                "MEI",
+                "SVG"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Syntax errors as you type (an unclosed tag, a mismatched end tag) as an undercurl and in the Problems panel",
+                    "Validation against an XSD bound with xsi:noNamespaceSchemaLocation: an element the schema does not allow is an error",
+                    "Completion of elements and attributes from the schema",
+                    "Auto-closing of a tag on >: typing <note> adds </note> after the caret",
+                    "Format Document",
+                    "XML: Restart XML Language Server and the other XML commands from the command palette; logs in Output → XML Support"
+                ],
+                "limits": [
+                    "XML: Open XML Documentation is a webview page: Diode has no webviews, so the command opens no page; the same docs are on GitHub (redhat-developer/vscode-xml, docs folder)",
+                    "Only the builds with the native LemMinX binary are listed (Linux, macOS, Windows x64): the Java-based universal build is not"
+                ]
+            },
+            "latest": {
+                "version": "0.30.0",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.67.0"
+                }
+            }
+        },
+        {
             "id": "redhat.vscode-yaml",
             "publisher": "redhat",
             "name": "vscode-yaml",
