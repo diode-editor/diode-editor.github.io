@@ -855,6 +855,49 @@
             }
         },
         {
+            "id": "meta.pyrefly",
+            "publisher": "meta",
+            "name": "pyrefly",
+            "displayName": "Pyrefly - Python Language Tooling",
+            "description": "Python autocomplete, typechecking, code navigation and more! Powered by Pyrefly, an open-source language server",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters",
+                "Other"
+            ],
+            "tags": [
+                "multi-root ready",
+                "python",
+                "type",
+                "typecheck",
+                "typehint",
+                "completion",
+                "lint"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Type errors from the bundled native Pyrefly server as an undercurl, in the hover and in the Problems panel (with a pyrefly.toml, see the readme)",
+                    "Hover with signatures and docstrings, also for functions from other files of the project",
+                    "Go to definition (F12) into project files and into the standard library",
+                    "Completion of module members (os.pa → path) and semantic highlighting",
+                    "Overrides / Implemented by code lenses that jump to the other method",
+                    "Pyrefly: Restart Pyrefly Client from the command palette; logs in Output → Pyrefly language server"
+                ],
+                "limits": [
+                    "No Jupyter notebooks: Diode has no notebook editor, so the notebook support of the extension stays idle"
+                ]
+            },
+            "latest": {
+                "version": "1.5.0",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.103.0"
+                }
+            }
+        },
+        {
             "id": "metaphore.kanagawa-vscode-color-theme",
             "publisher": "metaphore",
             "name": "kanagawa-vscode-color-theme",
