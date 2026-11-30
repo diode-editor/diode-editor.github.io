@@ -387,6 +387,7 @@
                     "Intelephense: Index workspace, Cancel indexing and Enter licence key from the command palette; logs in Output → intelephense"
                 ],
                 "limits": [
+                    "Needs Diode 0.21.1 or newer: on 0.21.0 and older the Intelephense server crashes at startup (\"e.Console is not a constructor\" in Output → intelephense), so nothing above works there",
                     "Premium features (rename, code actions, go to implementation and others) need a licence key from intelephense.com, as in VS Code: this is the extension's licensing, not a Diode gap"
                 ]
             },
