@@ -1,0 +1,52 @@
+{
+    "schemaVersion": 1,
+    "id": "unifiedjs.vscode-mdx",
+    "publisher": "unifiedjs",
+    "name": "vscode-mdx",
+    "displayName": "MDX",
+    "description": "Language support for MDX",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages"
+    ],
+    "tags": [
+        "mdx",
+        "markdown"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Highlighting of `.mdx` files: markdown, JSX elements and `{…}` expressions, ESM `import`/`export` and fenced code blocks",
+            "TypeScript diagnostics of JSX expressions and components: an undercurl and a line in the Problems panel",
+            "Hover on imported components and on symbols in expressions, with their types and doc comments",
+            "MDX: Toggle Emphasis, Toggle Strong (Ctrl+B), Toggle Delete and Toggle Inline Code on a selection, from the command palette and the editor context menu",
+            "The TypeScript plugin of the extension in the built-in TypeScript: `.ts` and `.tsx` files keep working next to `.mdx`"
+        ],
+        "limits": [
+            "Needs Diode 0.21.1 or newer: older versions do not ship TypeScript where the extension looks for it and do not wake the built-in TypeScript for `.mdx` files",
+            "Ctrl+I (Toggle Emphasis) reaches Diode as Tab in a terminal without the kitty keyboard protocol: run MDX: Toggle Emphasis from the command palette",
+            "Dropping an image into the editor does not insert markdown: Diode has no drag and drop into the editor"
+        ]
+    },
+    "repository": "https://github.com/mdx-js/mdx-analyzer",
+    "license": "MIT",
+    "homepage": "https://github.com/mdx-js/mdx-analyzer/tree/main/packages/vscode-mdx",
+    "readme": "# MDX\n\nLanguage support for [MDX](https://mdxjs.com) from the unified collective: highlighting of markdown, JSX and expressions in `.mdx` files, TypeScript diagnostics and hover in JSX, and commands that toggle emphasis, strong, strikethrough and inline code on a selection. The language server, the TypeScript plugin and the grammar ship inside the extension, nothing else to install.\n\nRequirements:\n\n- **Diode 0.21.1 or newer.** The extension takes TypeScript from the editor's install directory and wakes the built-in TypeScript, which serves `.mdx` files through the extension's plugin; older Diode binaries do neither.\n- **A `tsconfig.json`** (or `jsconfig.json`) for type checking, as in VS Code: `\"mdx\": { \"checkMdx\": true }` in it turns on type errors in `.mdx` files. Types of components from libraries come from the project's `node_modules`.\n\nKnown behavior:\n\n- **Ctrl+I** is the same key as Tab for most terminals, so it indents instead of toggling emphasis. Terminals with the kitty keyboard protocol (kitty, WezTerm, Ghostty, foot) tell them apart; elsewhere run **MDX: Toggle Emphasis** from the command palette. **Ctrl+B** (Toggle Strong) works everywhere.\n- The toggle commands act when the selection sits inside one run of text, as in VS Code: to remove emphasis, put the cursor inside the emphasized word rather than selecting the markers.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.8.18",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.100.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/unifiedjs/vscode-mdx/1.8.18/file/unifiedjs.vscode-mdx-1.8.18.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "1e3c27c6c66d11ab2333362ec4a6255741a57ca6d226b33315308beaff634c85",
+            "size": 751371,
+            "publishedAt": "2026-08-28T13:41:47.586785Z"
+        }
+    ]
+}

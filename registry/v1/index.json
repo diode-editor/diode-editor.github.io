@@ -1613,6 +1613,43 @@
             }
         },
         {
+            "id": "unifiedjs.vscode-mdx",
+            "publisher": "unifiedjs",
+            "name": "vscode-mdx",
+            "displayName": "MDX",
+            "description": "Language support for MDX",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages"
+            ],
+            "tags": [
+                "mdx",
+                "markdown"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Highlighting of `.mdx` files: markdown, JSX elements and `{…}` expressions, ESM `import`/`export` and fenced code blocks",
+                    "TypeScript diagnostics of JSX expressions and components: an undercurl and a line in the Problems panel",
+                    "Hover on imported components and on symbols in expressions, with their types and doc comments",
+                    "MDX: Toggle Emphasis, Toggle Strong (Ctrl+B), Toggle Delete and Toggle Inline Code on a selection, from the command palette and the editor context menu",
+                    "The TypeScript plugin of the extension in the built-in TypeScript: `.ts` and `.tsx` files keep working next to `.mdx`"
+                ],
+                "limits": [
+                    "Needs Diode 0.21.1 or newer: older versions do not ship TypeScript where the extension looks for it and do not wake the built-in TypeScript for `.mdx` files",
+                    "Ctrl+I (Toggle Emphasis) reaches Diode as Tab in a terminal without the kitty keyboard protocol: run MDX: Toggle Emphasis from the command palette",
+                    "Dropping an image into the editor does not insert markdown: Diode has no drag and drop into the editor"
+                ]
+            },
+            "latest": {
+                "version": "1.8.18",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.100.0"
+                }
+            }
+        },
+        {
             "id": "usernamehw.errorlens",
             "publisher": "usernamehw",
             "name": "errorlens",
