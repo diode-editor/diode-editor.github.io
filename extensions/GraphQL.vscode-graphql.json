@@ -1,0 +1,44 @@
+{
+    "schemaVersion": 1,
+    "id": "GraphQL.vscode-graphql",
+    "publisher": "GraphQL",
+    "name": "vscode-graphql",
+    "displayName": "GraphQL: Language Feature Support",
+    "description": "GraphQL LSP extension that adds autocompletion, validation, go to definition, hover, outline and more.",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Linters", "Other"],
+    "tags": ["graphql", "lsp", "graph"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Diagnostics against the schema from `graphql-config`: an unknown field is an undercurl and a line in the Problems panel",
+            "Completion of fields by the schema, in `.graphql` files and in `gql` template literals in TypeScript and JavaScript",
+            "Hover on a field with its type and description",
+            "Go to definition (F12) from a query into the schema file",
+            "Syntax highlighting of `.graphql` and of embedded `gql` templates, from the GraphQL: Syntax Highlighting dependency, which is installed with it"
+        ],
+        "limits": [
+            "Needs a `graphql-config` file (`.graphqlrc.yml`, `graphql.config.*` or a `graphql` key in `package.json`) with `schema` and `documents`: without it only highlighting works, as in VS Code"
+        ]
+    },
+    "repository": "https://github.com/graphql/graphiql",
+    "license": "MIT",
+    "homepage": "https://github.com/graphql/graphiql/blob/main/packages/vscode-graphql/README.md",
+    "readme": "# GraphQL: Language Feature Support\n\nThe official GraphQL language server for `.graphql` files and for GraphQL embedded in TypeScript and JavaScript (`gql` and `graphql` template literals): validation against your schema, completion of fields, arguments and types, hover with types and descriptions, go to definition, and document outline. The server runs on Node.js inside the extension, no toolchain is needed.\n\nRequirements:\n\n- A **graphql-config** file in the project, for example `.graphqlrc.yml`:\n\n  ```yaml\n  schema: schema.graphql\n  documents: \"src/**/*.{graphql,ts,tsx}\"\n  ```\n\n  Without it the server starts but only highlighting works.\n- **GraphQL: Syntax Highlighting** (`GraphQL.vscode-graphql-syntax`) is a dependency and is installed together with this extension.\n\nKnown behavior:\n\n- The extension activates in every workspace that has a `package.json`. In a project without a graphql-config file it writes `graphql-config error, only highlighting is enabled` to its own output channel **GraphQL Language Server**; nothing pops up, exactly as in VS Code.\n- Go to definition of a field with a description lands on the description line: the server reports the definition range from there.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.0.1",
+            "engines": {
+                "vscode": "^1.63.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/GraphQL/vscode-graphql/1.0.1/file/GraphQL.vscode-graphql-1.0.1.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "df48eeb4f6d326d74ed065f87074b03f1ee6b7e784df070057e8713767ad4c2d",
+            "size": 21427271,
+            "publishedAt": "2026-11-07T14:15:46.614Z"
+        }
+    ]
+}
