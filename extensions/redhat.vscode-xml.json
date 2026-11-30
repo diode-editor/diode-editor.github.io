@@ -1,0 +1,112 @@
+{
+    "schemaVersion": 1,
+    "id": "redhat.vscode-xml",
+    "publisher": "redhat",
+    "name": "vscode-xml",
+    "displayName": "XML",
+    "description": "XML Language Support by Red Hat",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Linters", "Formatters", "Snippets"],
+    "tags": ["xml", "xsl", "xsd", "dtd", "RelaxNG", "rng", "rnc", "TEI", "MEI", "SVG"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Syntax errors as you type (an unclosed tag, a mismatched end tag) as an undercurl and in the Problems panel",
+            "Validation against an XSD bound with xsi:noNamespaceSchemaLocation: an element the schema does not allow is an error",
+            "Completion of elements and attributes from the schema",
+            "Auto-closing of a tag on >: typing <note> adds </note> after the caret",
+            "Format Document",
+            "XML: Restart XML Language Server and the other XML commands from the command palette; logs in Output → XML Support"
+        ],
+        "limits": [
+            "XML: Open XML Documentation is a webview page: Diode has no webviews, so the command opens no page; the same docs are on GitHub (redhat-developer/vscode-xml, docs folder)",
+            "Only the builds with the native LemMinX binary are listed (Linux, macOS, Windows x64): the Java-based universal build is not"
+        ]
+    },
+    "repository": "https://github.com/redhat-developer/vscode-xml",
+    "license": "EPL-2.0",
+    "homepage": "https://github.com/redhat-developer/vscode-xml#readme",
+    "readme": "# XML\n\nXML language support from Red Hat, powered by the LemMinX language server: syntax errors as you type, validation and completion from XML Schema (XSD), DTD and RelaxNG, auto-closing of tags, Format Document, and the XML commands from the command palette (validate, bind to a grammar, generate a schema, surround with tags, minify, restart the server).\n\nRequirements:\n\n- None. This registry entry ships the platform-specific builds with the native LemMinX binary inside: Java is not needed. With Java on PATH the extension prefers its bundled Java server, as in VS Code; `\"xml.server.preferBinary\": true` keeps the native one.\n\nKnown behavior:\n\n- A document is tied to its schema the usual way: `xsi:noNamespaceSchemaLocation` / `xsi:schemaLocation`, a `<!DOCTYPE>`, an `<?xml-model?>` instruction, or the `xml.fileAssociations` setting. A file with none of them gets the \"No grammar constraints\" hint.\n- Schemas referenced by URL are downloaded once into `~/.lemminx/cache`; without the network such a schema is skipped.\n- The extension asks about Red Hat telemetry on start; turn it off with `\"redhat.telemetry.enabled\": false`.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode. The extension ships platform-specific builds with the native LemMinX binary inside; the registry entry carries one artifact per platform.\n",
+    "versions": [
+        {
+            "version": "0.30.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.67.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/redhat/vscode-xml/linux-x64/0.30.0/file/redhat.vscode-xml-0.30.0@linux-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "82dbd075699a3e57d641b5a9a1d2b65fb67e742cef2bb37d744e2aa63785a46a",
+            "targetPlatform": "linux-x64",
+            "size": 55988138,
+            "publishedAt": "2026-11-30T14:55:58.792Z"
+        },
+        {
+            "version": "0.30.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.67.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/redhat/vscode-xml/linux-arm64/0.30.0/file/redhat.vscode-xml-0.30.0@linux-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "481c35faa8d960f13427c159c27dac1e2461325479da72d4d7e30b0245b4e9ce",
+            "targetPlatform": "linux-arm64",
+            "size": 55641463,
+            "publishedAt": "2026-11-30T14:55:53.981Z"
+        },
+        {
+            "version": "0.30.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.67.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/redhat/vscode-xml/darwin-x64/0.30.0/file/redhat.vscode-xml-0.30.0@darwin-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "6977f6dafcf20b0ed83aad870106bd82b558f9d63c6411ef720e4d4154f1b9e7",
+            "targetPlatform": "darwin-x64",
+            "size": 55640895,
+            "publishedAt": "2026-11-30T14:55:48.581Z"
+        },
+        {
+            "version": "0.30.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.67.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/redhat/vscode-xml/darwin-arm64/0.30.0/file/redhat.vscode-xml-0.30.0@darwin-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "c776b4fc9280bbc15ebf4de05b9c3b6de37b3d65b704b79f6557a0895c92c041",
+            "targetPlatform": "darwin-arm64",
+            "size": 55718011,
+            "publishedAt": "2026-11-30T14:55:42.850Z"
+        },
+        {
+            "version": "0.30.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.67.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/redhat/vscode-xml/win32-x64/0.30.0/file/redhat.vscode-xml-0.30.0@win32-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "8a8d05383f99bd724e0bbeac3f2f2f4d8e807dc481ecba1bc75a7e9495732da4",
+            "targetPlatform": "win32-x64",
+            "size": 55970113,
+            "publishedAt": "2026-11-30T14:56:04.120Z"
+        }
+    ]
+}
