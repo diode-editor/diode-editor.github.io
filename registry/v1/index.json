@@ -1250,6 +1250,47 @@
             }
         },
         {
+            "id": "myriad-dreamin.tinymist",
+            "publisher": "myriad-dreamin",
+            "name": "tinymist",
+            "displayName": "Tinymist Typst",
+            "description": "An integrated language service for Typst",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Debuggers",
+                "Formatters"
+            ],
+            "tags": [
+                "typst",
+                "lsp",
+                "language-server"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Highlighting of `.typ` files with the server's semantic tokens: headings, *strong* and _emphasis_ markup, functions, parameters and keywords",
+                    "Syntax and compile errors as you type: an undercurl and a line in the Problems panel",
+                    "Completion of functions and parameters (#tab → table) and hover with their signatures and documentation",
+                    "Go to definition, Format Document (typstyle) and the Profile / Export / PDF code lenses",
+                    "Typst: Export the Opened File as PDF writes the `.pdf` next to the source file; other export formats from Typst: Export the Opened File as Specified Format",
+                    "The Tinymist activity bar: Tool, Package and Label trees"
+                ],
+                "limits": [
+                    "Needs Diode 0.21.1 or newer: older versions fail to activate the extension",
+                    "No live preview: Typst Preview, the Symbol and Content views, the template gallery, the font view and the profiling reports are webviews, which Diode does not have. Export to PDF or PNG and open the file in a viewer instead",
+                    "Pasting or dropping an image into the editor inserts nothing special: Diode has no drag and drop and pastes plain text"
+                ]
+            },
+            "latest": {
+                "version": "0.15.12",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.97.0"
+                }
+            }
+        },
+        {
             "id": "redhat.java",
             "publisher": "redhat",
             "name": "java",
