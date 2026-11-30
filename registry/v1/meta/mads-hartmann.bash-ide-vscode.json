@@ -1,0 +1,51 @@
+{
+    "schemaVersion": 1,
+    "id": "mads-hartmann.bash-ide-vscode",
+    "publisher": "mads-hartmann",
+    "name": "bash-ide-vscode",
+    "displayName": "Bash IDE",
+    "description": "A language server for Bash",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Other"
+    ],
+    "tags": [
+        "shell script",
+        "bash script",
+        "bash"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Hover on functions with the comment above their definition, also from sourced files",
+            "Go to definition (F12), find references and rename",
+            "Completion of built-in commands and of the script's own functions, also from sourced files",
+            "Diagnostics from shellcheck as an undercurl and in the Problems panel, with quick fixes (apply the fix, disable the rule)",
+            "Format Document with shfmt",
+            "Document symbols (Ctrl+Shift+O) and workspace symbols"
+        ],
+        "limits": [
+            "Diagnostics need `shellcheck` and formatting needs `shfmt` on PATH: the extension does not bundle them, as in VS Code"
+        ]
+    },
+    "repository": "https://github.com/bash-lsp/bash-language-server",
+    "license": "MIT",
+    "homepage": "https://github.com/bash-lsp/bash-language-server#readme",
+    "readme": "# Bash IDE\n\nLanguage support for Bash and other shell scripts, powered by bash-language-server: hover with the comment above a definition, go to definition, references, rename, completion of commands and of the script's own functions and variables, document and workspace symbols. The server runs on Node.js inside the extension and follows `source` statements to other scripts.\n\nRequirements:\n\n- **shellcheck** on PATH for diagnostics and quick fixes (`apt install shellcheck`, `brew install shellcheck`). Without it the extension still works, only the linting is off. Another path: `bashIde.shellcheckPath`.\n- **shfmt** on PATH for Format Document (`apt install shfmt`, `brew install shfmt`). Another path: `bashIde.shfmt.path`.\n\nKnown behavior:\n\n- Hover documentation for command flags needs an explainshell server, set with `bashIde.explainshellEndpoint`; without it the hover shows only the script's own symbols.\n- With the ShellCheck extension (`timonwong.shellcheck`) installed too, every ShellCheck diagnostic shows up twice, once from each extension, exactly as in VS Code. Keep one of them, or set `bashIde.shellcheckPath` to an empty string.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.43.2",
+            "engines": {
+                "vscode": "^1.91.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/mads-hartmann/bash-ide-vscode/1.43.2/file/mads-hartmann.bash-ide-vscode-1.43.2.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "2eb16563ed946b801a45d3d298f0ca35a268d39656ea18f33062ff9d65fc04c2",
+            "size": 5334250,
+            "publishedAt": "2026-09-21T03:38:44.995Z"
+        }
+    ]
+}

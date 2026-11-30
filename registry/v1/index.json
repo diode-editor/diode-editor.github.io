@@ -885,6 +885,42 @@
             }
         },
         {
+            "id": "mads-hartmann.bash-ide-vscode",
+            "publisher": "mads-hartmann",
+            "name": "bash-ide-vscode",
+            "displayName": "Bash IDE",
+            "description": "A language server for Bash",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Other"
+            ],
+            "tags": [
+                "shell script",
+                "bash script",
+                "bash"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Hover on functions with the comment above their definition, also from sourced files",
+                    "Go to definition (F12), find references and rename",
+                    "Completion of built-in commands and of the script's own functions, also from sourced files",
+                    "Diagnostics from shellcheck as an undercurl and in the Problems panel, with quick fixes (apply the fix, disable the rule)",
+                    "Format Document with shfmt",
+                    "Document symbols (Ctrl+Shift+O) and workspace symbols"
+                ],
+                "limits": [
+                    "Diagnostics need `shellcheck` and formatting needs `shfmt` on PATH: the extension does not bundle them, as in VS Code"
+                ]
+            },
+            "latest": {
+                "version": "1.43.2",
+                "engines": {
+                    "vscode": "^1.91.0"
+                }
+            }
+        },
+        {
             "id": "maptz.regionfolder",
             "publisher": "maptz",
             "name": "regionfolder",
