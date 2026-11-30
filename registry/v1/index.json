@@ -385,6 +385,52 @@
             }
         },
         {
+            "id": "astro-build.astro-vscode",
+            "publisher": "astro-build",
+            "name": "astro-vscode",
+            "displayName": "Astro",
+            "description": "Language support for Astro",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Formatters",
+                "Linters"
+            ],
+            "tags": [
+                "astro",
+                "node",
+                "typescript",
+                "javascript",
+                "react",
+                "vue",
+                "svelte",
+                "Static site generator"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Highlighting of `.astro` files: the frontmatter, the template and the `<style>` and `<script>` blocks",
+                    "TypeScript diagnostics of the frontmatter and the template: an undercurl and a line in the Problems panel",
+                    "Completion of HTML tags and attributes, of imported components and their props, and of CSS in `<style>`; a closing tag after `>`",
+                    "Hover and go to definition (F12) on imported components and on TypeScript symbols, across `.astro` and `.ts` files",
+                    "Formatting of `.astro` files with the bundled Prettier plugin; the extension's page and component snippets",
+                    "The TypeScript plugin of the extension in the built-in TypeScript: `.ts` files import `.astro` components with their types",
+                    "Astro: Find File References, Select TypeScript Version, Reload Projects and Open tsconfig from the command palette"
+                ],
+                "limits": [
+                    "Needs Diode 0.21.1 or newer: older versions do not ship TypeScript where the extension looks for it, and it fails to activate",
+                    "Dropping a file into the editor does not insert an import: Diode has no drag and drop into the editor"
+                ]
+            },
+            "latest": {
+                "version": "2.17.5",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.101.0"
+                }
+            }
+        },
+        {
             "id": "biomejs.biome",
             "publisher": "biomejs",
             "name": "biome",
