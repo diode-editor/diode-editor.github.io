@@ -352,6 +352,52 @@
             }
         },
         {
+            "id": "bmewburn.vscode-intelephense-client",
+            "publisher": "bmewburn",
+            "name": "vscode-intelephense-client",
+            "displayName": "PHP Intelephense",
+            "description": "PHP code intelligence for Visual Studio Code",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters",
+                "Formatters"
+            ],
+            "tags": [
+                "php",
+                "intellisense",
+                "references",
+                "symbols",
+                "format",
+                "multi-root ready",
+                "language server",
+                "autocomplete",
+                "language",
+                "support"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Diagnostics from the bundled Intelephense server as an undercurl and in the Problems panel (Undefined function, undefined types and methods, syntax errors)",
+                    "Hover with signatures and documentation, for built-in functions (strlen) and for project symbols",
+                    "Completion of class members from other files of the project",
+                    "Go to definition (F12) into other project files",
+                    "Format Document and Format Selection",
+                    "Document symbols (Ctrl+Shift+O) and workspace symbols",
+                    "Intelephense: Index workspace, Cancel indexing and Enter licence key from the command palette; logs in Output → intelephense"
+                ],
+                "limits": [
+                    "Premium features (rename, code actions, go to implementation and others) need a licence key from intelephense.com, as in VS Code: this is the extension's licensing, not a Diode gap"
+                ]
+            },
+            "latest": {
+                "version": "1.18.5",
+                "engines": {
+                    "vscode": "^1.91.0"
+                }
+            }
+        },
+        {
             "id": "bradlc.vscode-tailwindcss",
             "publisher": "bradlc",
             "name": "vscode-tailwindcss",

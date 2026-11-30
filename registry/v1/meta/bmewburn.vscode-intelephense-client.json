@@ -1,0 +1,61 @@
+{
+    "schemaVersion": 1,
+    "id": "bmewburn.vscode-intelephense-client",
+    "publisher": "bmewburn",
+    "name": "vscode-intelephense-client",
+    "displayName": "PHP Intelephense",
+    "description": "PHP code intelligence for Visual Studio Code",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages",
+        "Linters",
+        "Formatters"
+    ],
+    "tags": [
+        "php",
+        "intellisense",
+        "references",
+        "symbols",
+        "format",
+        "multi-root ready",
+        "language server",
+        "autocomplete",
+        "language",
+        "support"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Diagnostics from the bundled Intelephense server as an undercurl and in the Problems panel (Undefined function, undefined types and methods, syntax errors)",
+            "Hover with signatures and documentation, for built-in functions (strlen) and for project symbols",
+            "Completion of class members from other files of the project",
+            "Go to definition (F12) into other project files",
+            "Format Document and Format Selection",
+            "Document symbols (Ctrl+Shift+O) and workspace symbols",
+            "Intelephense: Index workspace, Cancel indexing and Enter licence key from the command palette; logs in Output → intelephense"
+        ],
+        "limits": [
+            "Premium features (rename, code actions, go to implementation and others) need a licence key from intelephense.com, as in VS Code: this is the extension's licensing, not a Diode gap"
+        ]
+    },
+    "repository": "https://github.com/bmewburn/vscode-intelephense",
+    "license": "SEE LICENSE IN LICENSE.txt",
+    "homepage": "https://intelephense.com",
+    "readme": "# PHP Intelephense\n\nPHP code intelligence powered by the bundled Intelephense language server: diagnostics as you type (in the editor and in Problems), hover with signatures and documentation for built-in and project symbols, completion, go to definition, document and workspace symbols, and formatting. The server runs on Node.js inside the extension: no PHP installation and no other extension required.\n\nRequirements:\n\n- None. PHP itself is not needed for analysis; the PHP standard library stubs ship with the extension.\n\nLicensing:\n\n- Intelephense is proprietary freemium software. The free features above work without a key. Premium features (rename, code actions, go to implementation, declaration and type definition, find all implementations, folding, and others) need a licence key from https://intelephense.com, entered with **Intelephense: Enter licence key**. Without a key these features stay off, exactly as in VS Code.\n\nKnown behavior:\n\n- On activation the extension shows an \"Intelephense updated\" notification with a link to buy a licence.\n- The extension's own quick start asks to disable VS Code's built-in PHP Language Features. Diode ships only the PHP grammar, so there is nothing to disable; other third-party PHP language extensions should still be turned off.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.18.5",
+            "engines": {
+                "vscode": "^1.91.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/bmewburn/vscode-intelephense-client/1.18.5/file/bmewburn.vscode-intelephense-client-1.18.5.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "124e5ad2b7478c52ba68e35629d6ab0c1871fa89012defda8984b1377ff6e618",
+            "size": 5553051,
+            "publishedAt": "2026-06-21T00:44:20.789Z"
+        }
+    ]
+}
