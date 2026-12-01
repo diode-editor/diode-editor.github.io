@@ -287,6 +287,49 @@
             }
         },
         {
+            "id": "NomicFoundation.hardhat-solidity",
+            "publisher": "NomicFoundation",
+            "name": "hardhat-solidity",
+            "displayName": "Solidity",
+            "description": "Solidity and Hardhat support by the Hardhat team",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Snippets",
+                "Linters",
+                "Formatters"
+            ],
+            "tags": [
+                "solidity",
+                "ethereum",
+                "hardhat",
+                "evm",
+                "blockchain",
+                "compiler"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Highlighting of `.sol` files: the extension's grammar and the server's semantic tokens",
+                    "Syntax and compile errors from solc in Hardhat 2 projects: an undercurl and a line in the Problems panel; the extension downloads the solc version the project asks for",
+                    "Hover on variables, functions and contracts; go to definition (F12) into imported contracts; find references and rename",
+                    "Completion of names in scope and of import paths",
+                    "Format Document with the bundled prettier-plugin-solidity (`solidity.formatter`)",
+                    "Hardhat: Compile project, Hardhat: Clear cache and artifacts and Hardhat: Flatten this file and its dependencies from the command palette; the Hardhat tasks (compile, test, clean) in Run Task"
+                ],
+                "limits": [
+                    "The Hardhat tasks in Run Task need Diode 0.21.1 or newer: older versions do not list the `hardhat` task type. The Hardhat commands of the command palette work everywhere",
+                    "Hardhat 3 projects get no solc diagnostics: the extension reports Validation blocked (HH502) in the language status. Its bundled Hardhat 2.22 downloader does not work on Node.js 24 and newer, which Diode runs on. Highlighting, hover, go to definition, completion and formatting work"
+                ]
+            },
+            "latest": {
+                "version": "0.9.3",
+                "engines": {
+                    "vscode": "^1.101.0"
+                }
+            }
+        },
+        {
             "id": "Supermaven.supermaven",
             "publisher": "Supermaven",
             "name": "supermaven",
