@@ -1159,6 +1159,43 @@
             }
         },
         {
+            "id": "ms-python.black-formatter",
+            "publisher": "ms-python",
+            "name": "black-formatter",
+            "displayName": "Black Formatter",
+            "description": "Formatting support for Python files using the Black formatter.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Formatters"
+            ],
+            "tags": [
+                "python",
+                "formatting",
+                "black"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Format Document of a Python file with the bundled black",
+                    "Format on save (editor.formatOnSave)",
+                    "black-formatter.args, e.g. [\"--line-length\", \"40\"], change the result; the server restarts on a settings change",
+                    "Black Formatter: Restart Server from the command palette; logs in Output → Black Formatter",
+                    "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+                ],
+                "limits": [
+                    "No Jupyter notebooks: Diode has no notebook editor, so the notebook cell formatting of the extension stays idle"
+                ]
+            },
+            "latest": {
+                "version": "2026.8.0",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.82.0"
+                }
+            }
+        },
+        {
             "id": "ms-python.python",
             "publisher": "ms-python",
             "name": "python",

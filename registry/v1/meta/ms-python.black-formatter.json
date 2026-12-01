@@ -1,0 +1,52 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-python.black-formatter",
+    "publisher": "ms-python",
+    "name": "black-formatter",
+    "displayName": "Black Formatter",
+    "description": "Formatting support for Python files using the Black formatter.",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages",
+        "Formatters"
+    ],
+    "tags": [
+        "python",
+        "formatting",
+        "black"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Format Document of a Python file with the bundled black",
+            "Format on save (editor.formatOnSave)",
+            "black-formatter.args, e.g. [\"--line-length\", \"40\"], change the result; the server restarts on a settings change",
+            "Black Formatter: Restart Server from the command palette; logs in Output → Black Formatter",
+            "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+        ],
+        "limits": [
+            "No Jupyter notebooks: Diode has no notebook editor, so the notebook cell formatting of the extension stays idle"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-black-formatter",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-black-formatter",
+    "readme": "# Black Formatter\n\nPython formatting with [black](https://black.readthedocs.io): Format Document, format on save, and `black-formatter.args` (`--line-length`, …). black 26.5.1 and the formatter's language server are bundled inside the extension (`black-formatter.importStrategy: useBundled`); `fromEnvironment` uses the black of the selected environment instead.\n\nRequirements:\n\n- **Python 3.9 or newer on the machine.** The bundled black runs on the interpreter the Python extension (`ms-python.python`, installed with it) selects; with no virtual environment that is the `python3` on `PATH`. Another interpreter: `black-formatter.interpreter` or Python: Select Interpreter.\n- **Make it the formatter.** With another Python formatter installed (Ruff, …) pick Black: `\"[python]\": { \"editor.defaultFormatter\": \"ms-python.black-formatter\" }`, add `\"editor.formatOnSave\": true` to format on save.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "2026.8.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.82.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/black-formatter/2026.8.0/file/ms-python.black-formatter-2026.8.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "c8f4c1eeac6b5b5621d7ae5d24385224dcbcced1834c3f05f99670d791800cd3",
+            "size": 1233673,
+            "publishedAt": "2026-11-20T19:21:53.262Z"
+        }
+    ]
+}
