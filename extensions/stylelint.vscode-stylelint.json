@@ -1,0 +1,43 @@
+{
+    "schemaVersion": 1,
+    "id": "stylelint.vscode-stylelint",
+    "publisher": "stylelint",
+    "name": "vscode-stylelint",
+    "displayName": "Stylelint",
+    "description": "Official Stylelint extension for Visual Studio Code",
+    "kind": "proxy-openvsx",
+    "categories": ["Linters", "Snippets", "Programming Languages"],
+    "tags": ["css", "less", "sass", "scss", "sugarss", "lint", "linter", "style", "stylelint", "validation", "check"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Stylelint problems in CSS and PostCSS files as squiggles and in Problems, with the rule id (color-hex-length, …)",
+            "Stylelint: Fix all auto-fixable Problems rewrites the open file",
+            "Fix on save: editor.codeActionsOnSave { \"source.fixAll.stylelint\": \"explicit\" }",
+            "Stylelint: Lint All Files and Lint Workspace Folder put the problems of files that are not open into Problems",
+            "Quick fixes: disable a rule for the line or for the file, show the rule documentation",
+            "Completion of stylelint-disable comments with the rules reported on the line",
+            "Stylelint: Restart Stylelint Server from the command palette; logs in Output → Stylelint"
+        ]
+    },
+    "repository": "https://github.com/stylelint/vscode-stylelint",
+    "license": "MIT",
+    "homepage": "https://github.com/stylelint/vscode-stylelint#readme",
+    "readme": "# Stylelint\n\nLints CSS and PostCSS with the [Stylelint](https://stylelint.io) installed in your project: problems with the rule id as you type, quick fixes to disable a rule or open its documentation, Stylelint: Fix all auto-fixable Problems, fix on save through `editor.codeActionsOnSave` (`\"source.fixAll.stylelint\": \"explicit\"`), and Stylelint: Lint All Files for the files you have not opened. Other languages (SCSS, Less, …) are added with `stylelint.validate` and a custom syntax.\n\nRequirements:\n\n- **Stylelint in the project.** The extension does not bundle the linter: install it in the workspace together with a config, e.g. `npm install --save-dev stylelint stylelint-config-standard` and a `.stylelintrc.json` with `{ \"extends\": [\"stylelint-config-standard\"] }`. A globally installed Stylelint is used when the workspace has none; with neither, nothing is linted. Stylelint 14–18 is supported.\n- **Lint All Files reads the files from disk**, as in VS Code: unsaved changes of an open file are not in its result.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "3.0.0",
+            "engines": {
+                "vscode": ">=1.110.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/stylelint/vscode-stylelint/3.0.0/file/stylelint.vscode-stylelint-3.0.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "ccf00b8a8fa32254985d5ab1e503a4c3d21e8bc16ec1890b6e0480a65a99ba0b",
+            "size": 630376,
+            "publishedAt": "2026-11-04T03:41:33.889Z"
+        }
+    ]
+}
