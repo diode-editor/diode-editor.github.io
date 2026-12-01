@@ -1666,6 +1666,50 @@
             }
         },
         {
+            "id": "stylelint.vscode-stylelint",
+            "publisher": "stylelint",
+            "name": "vscode-stylelint",
+            "displayName": "Stylelint",
+            "description": "Official Stylelint extension for Visual Studio Code",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Linters",
+                "Snippets",
+                "Programming Languages"
+            ],
+            "tags": [
+                "css",
+                "less",
+                "sass",
+                "scss",
+                "sugarss",
+                "lint",
+                "linter",
+                "style",
+                "stylelint",
+                "validation",
+                "check"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Stylelint problems in CSS and PostCSS files as squiggles and in Problems, with the rule id (color-hex-length, …)",
+                    "Stylelint: Fix all auto-fixable Problems rewrites the open file",
+                    "Fix on save: editor.codeActionsOnSave { \"source.fixAll.stylelint\": \"explicit\" }",
+                    "Stylelint: Lint All Files and Lint Workspace Folder put the problems of files that are not open into Problems",
+                    "Quick fixes: disable a rule for the line or for the file, show the rule documentation",
+                    "Completion of stylelint-disable comments with the rules reported on the line",
+                    "Stylelint: Restart Stylelint Server from the command palette; logs in Output → Stylelint"
+                ]
+            },
+            "latest": {
+                "version": "3.0.0",
+                "engines": {
+                    "vscode": ">=1.110.0"
+                }
+            }
+        },
+        {
             "id": "svelte.svelte-vscode",
             "publisher": "svelte",
             "name": "svelte-vscode",
