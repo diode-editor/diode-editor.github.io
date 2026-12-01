@@ -1444,6 +1444,41 @@
             }
         },
         {
+            "id": "oxc.oxc-vscode",
+            "publisher": "oxc",
+            "name": "oxc-vscode",
+            "displayName": "Oxc",
+            "description": "Oxlint and Oxfmt editor integration",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Formatters",
+                "Linters"
+            ],
+            "tags": [
+                "formatter",
+                "linter",
+                "oxc",
+                "oxfmt",
+                "oxlint"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "oxlint problems in JavaScript and TypeScript as squiggles and in Problems, with the rule id (eslint(no-debugger), …)",
+                    "Quick fixes: the rule's fix, disable the rule for the line or for the file",
+                    "Oxc: Fix all auto-fixable problems (file) applies the safe fixes to the open file",
+                    "Format Document through oxfmt with \"editor.defaultFormatter\": \"oxc.oxc-vscode\"",
+                    "Oxc: Toggle whether oxlint is enabled / oxfmt is enabled, Restart oxlint Server / oxfmt Server; logs in Output → Oxc (Lint) and Oxc (Fmt)"
+                ]
+            },
+            "latest": {
+                "version": "1.64.1",
+                "engines": {
+                    "vscode": ">=1.93.0"
+                }
+            }
+        },
+        {
             "id": "redhat.ansible",
             "publisher": "redhat",
             "name": "ansible",
