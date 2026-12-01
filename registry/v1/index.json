@@ -1334,6 +1334,49 @@
             }
         },
         {
+            "id": "redhat.ansible",
+            "publisher": "redhat",
+            "name": "ansible",
+            "displayName": "Ansible",
+            "description": "Ansible language support",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters"
+            ],
+            "tags": [
+                "ansible",
+                "yaml",
+                "autocompletion",
+                "validation"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Playbooks, roles, tasks and vars files are recognized as the Ansible language (`playbook.yml`, `site.yml`, `tasks/*.yml`, …) with Ansible and Jinja highlighting",
+                    "Completion of module names (`ansible.builtin.cop` → `copy`) and of their options, required ones marked",
+                    "Hover on a module with its documentation from `ansible-doc`",
+                    "Go to Definition on a module opens its source",
+                    "Diagnostics from ansible-lint as an undercurl and in the Problems panel",
+                    "Ansible: Create an empty Ansible playbook opens an untitled playbook",
+                    "Ansible Playbook: Run playbook via `ansible-playbook` runs the file in the Ansible Terminal",
+                    "The ansible-core version and the Python interpreter in the status bar"
+                ],
+                "limits": [
+                    "Hover, completion of module options and validation need `ansible-core` (`ansible-doc`), linting needs `ansible-lint` on PATH or in the selected Python environment: the extension does not bundle them, as in VS Code",
+                    "Ansible Development Tools (the Ansible view in the activity bar) and the Content Creator forms (Create New Collection, Add Role, Create a Devfile, …) are webviews and do not open in Diode",
+                    "Ansible Lightspeed needs Red Hat sign-in and webviews: sign-in, generation, explanation and training matches are not available",
+                    "The Ansible Development Tools MCP server is ignored: Diode has no language models"
+                ]
+            },
+            "latest": {
+                "version": "26.11.1",
+                "engines": {
+                    "vscode": "^1.91.0"
+                }
+            }
+        },
+        {
             "id": "redhat.java",
             "publisher": "redhat",
             "name": "java",
