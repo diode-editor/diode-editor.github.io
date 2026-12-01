@@ -1196,6 +1196,42 @@
             }
         },
         {
+            "id": "ms-python.debugpy",
+            "publisher": "ms-python",
+            "name": "debugpy",
+            "displayName": "Python Debugger",
+            "description": "Python Debugger extension using debugpy.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Debuggers"
+            ],
+            "tags": [
+                "python",
+                "debugger",
+                "debugpy"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "launch.json configurations of type debugpy: F5 stops on breakpoints, VARIABLES shows the locals",
+                    "Step Over, Into and Out with the CALL STACK; the Debug Console evaluates in the paused frame",
+                    "Python Debugger: Debug Python File debugs the current file without launch.json",
+                    "F5 without launch.json: Python Debugger in the debugger list, then the debugpy configurations",
+                    "debugpy <file>.py in a new integrated terminal starts a debug session (no-config debugging)"
+                ],
+                "limits": [
+                    "Debug visualizers (the hex decoder in VARIABLES) are not shown: Diode has no visualizer UI"
+                ]
+            },
+            "latest": {
+                "version": "2026.6.0",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.92.0"
+                }
+            }
+        },
+        {
             "id": "ms-python.flake8",
             "publisher": "ms-python",
             "name": "flake8",
@@ -1296,8 +1332,7 @@
                 ],
                 "limits": [
                     "No IntelliSense: completions, hover and go to definition come from Pylance, which is not on Open VSX. Install a language server from the marketplace instead (basedpyright, ruff)",
-                    "Debugging needs ms-python.debugpy, which is not in the Diode marketplace yet",
-                    "The extension pack is not installed with it: install Python Environments (ms-python.vscode-python-envs) separately"
+                    "The extension pack is not installed with it: install Python Debugger (ms-python.debugpy) for debugging and Python Environments (ms-python.vscode-python-envs) separately"
                 ]
             },
             "latest": {
