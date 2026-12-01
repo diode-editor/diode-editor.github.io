@@ -1,0 +1,44 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-python.mypy-type-checker",
+    "publisher": "ms-python",
+    "name": "mypy-type-checker",
+    "displayName": "Mypy Type Checker",
+    "description": "Type checking support for Python files using Mypy.",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Linters", "Formatters"],
+    "tags": ["python", "mypy"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Mypy errors as squiggles and in Problems after a save, e.g. Incompatible types in assignment; the message on hover",
+            "mypy-type-checker.reportingScope: workspace reports every file of the folder, not only the open ones",
+            "mypy-type-checker.args, e.g. [\"--strict\"], change the diagnostics; the server restarts on a settings change",
+            "Mypy: Restart Server from the command palette; logs in Output → Mypy Type Checker",
+            "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+        ],
+        "limits": [
+            "Pinned to 2026.4.0 (mypy 1.15.0): the Open VSX builds 2026.6.0 and 2026.8.0 miss the vscode_common_python_lsp package and their server fails on start in any editor"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-mypy",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-mypy",
+    "readme": "# Mypy Type Checker\n\nPython type checking with [mypy](https://mypy-lang.org): errors as squiggles and in Problems, on open and on save, for the open files or the whole workspace (`mypy-type-checker.reportingScope: workspace`), with `mypy-type-checker.args` (`--strict`, `--config-file=…`) and `mypy.ini` / `pyproject.toml` respected. mypy 1.15.0 and the checker's language server are bundled inside the extension (`mypy-type-checker.importStrategy: useBundled`); `fromEnvironment` uses the mypy of the selected environment instead.\n\nRequirements:\n\n- **Python 3.10 or newer on the machine.** The bundled mypy runs on the interpreter the Python extension (`ms-python.python`, installed with it) selects; with no virtual environment that is the `python3` on `PATH`. Another interpreter: `mypy-type-checker.interpreter` or Python: Select Interpreter.\n\nKnown issue: the Open VSX builds 2026.6.0 and 2026.8.0 of this extension are missing the `vscode_common_python_lsp` Python package, so their language server stops with `ModuleNotFoundError` right on start (in VS Code as well). The registry stays on 2026.4.0, the last complete build, until a fixed one is published.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "2026.4.0",
+            "engines": {
+                "vscode": "^1.75.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/mypy-type-checker/2026.4.0/file/ms-python.mypy-type-checker-2026.4.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "026e17e1de221ff0305b139902d3ef94b73ce225720a0f971d741704bea7ca2f",
+            "size": 3157534,
+            "publishedAt": "2026-04-29T04:31:42.468Z"
+        }
+    ]
+}
