@@ -1196,6 +1196,42 @@
             }
         },
         {
+            "id": "ms-python.mypy-type-checker",
+            "publisher": "ms-python",
+            "name": "mypy-type-checker",
+            "displayName": "Mypy Type Checker",
+            "description": "Type checking support for Python files using Mypy.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters",
+                "Formatters"
+            ],
+            "tags": [
+                "python",
+                "mypy"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Mypy errors as squiggles and in Problems after a save, e.g. Incompatible types in assignment; the message on hover",
+                    "mypy-type-checker.reportingScope: workspace reports every file of the folder, not only the open ones",
+                    "mypy-type-checker.args, e.g. [\"--strict\"], change the diagnostics; the server restarts on a settings change",
+                    "Mypy: Restart Server from the command palette; logs in Output → Mypy Type Checker",
+                    "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+                ],
+                "limits": [
+                    "Pinned to 2026.4.0 (mypy 1.15.0): the Open VSX builds 2026.6.0 and 2026.8.0 miss the vscode_common_python_lsp package and their server fails on start in any editor"
+                ]
+            },
+            "latest": {
+                "version": "2026.4.0",
+                "engines": {
+                    "vscode": "^1.75.0"
+                }
+            }
+        },
+        {
             "id": "ms-python.python",
             "publisher": "ms-python",
             "name": "python",
