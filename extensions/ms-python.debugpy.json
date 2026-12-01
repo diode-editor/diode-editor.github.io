@@ -1,0 +1,126 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-python.debugpy",
+    "publisher": "ms-python",
+    "name": "debugpy",
+    "displayName": "Python Debugger",
+    "description": "Python Debugger extension using debugpy.",
+    "kind": "proxy-openvsx",
+    "categories": ["Debuggers"],
+    "tags": ["python", "debugger", "debugpy"],
+    "support": {
+        "level": "full",
+        "works": [
+            "launch.json configurations of type debugpy: F5 stops on breakpoints, VARIABLES shows the locals",
+            "Step Over, Into and Out with the CALL STACK; the Debug Console evaluates in the paused frame",
+            "Python Debugger: Debug Python File debugs the current file without launch.json",
+            "F5 without launch.json: Python Debugger in the debugger list, then the debugpy configurations",
+            "debugpy <file>.py in a new integrated terminal starts a debug session (no-config debugging)"
+        ],
+        "limits": [
+            "Debug visualizers (the hex decoder in VARIABLES) are not shown: Diode has no visualizer UI"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-python-debugger",
+    "license": "MIT",
+    "homepage": "https://github.com/Microsoft/vscode-python-debugger",
+    "readme": "# Python Debugger\n\nMicrosoft's debugger for Python, built on [debugpy](https://github.com/microsoft/debugpy): launch a script or a module, attach to a running process or a remote debug server, stop on breakpoints, step, inspect variables and evaluate in the Debug Console.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode. It ships platform-specific builds; the registry entry carries one artifact per platform.\n\n## Requirements\n\n- Python 3.9 or newer on the machine. debugpy itself is bundled in the extension.\n- The **Python** extension (`ms-python.python`), installed from the marketplace with it: it picks the interpreter the debugger runs (the machine's `python3` unless you select another environment).\n\n## What works in Diode\n\n`launch.json` configurations of type `debugpy` (in `.diode/launch.json`): F5 stops on breakpoints, VARIABLES shows the locals, Step Over / Into / Out move through the CALL STACK, and the Debug Console evaluates expressions in the paused frame. **Python Debugger: Debug Python File** debugs the current file in the integrated terminal without a `launch.json`. F5 with no `launch.json` offers **Python Debugger** in the debugger list and then the debugpy configurations (Python File, Module, Remote Attach, Attach using Process ID, Django, FastAPI, Flask, Pyramid). Typing `debugpy <file>.py` in a new integrated terminal starts a debug session for it (no-config debugging).\n\n## What does not\n\nThe debug visualizers of debugpy (the hex decoder in VARIABLES) are not shown: Diode has no visualizer UI. Diode does not forward ports, so the port attributes the extension declares for its adapter have no effect.\n",
+    "versions": [
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/linux-x64/2026.6.0/file/ms-python.debugpy-2026.6.0@linux-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "c7744af4bf72978f5792624a71c80e2b622a1118574fada3a903d70ac03d5bca",
+            "targetPlatform": "linux-x64",
+            "size": 4700833,
+            "publishedAt": "2026-05-01T04:48:42.350Z"
+        },
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/linux-arm64/2026.6.0/file/ms-python.debugpy-2026.6.0@linux-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "4e7aa92b0459c1010ee010a79b35ecc16328b943a84589bd9e8ead3d4eb0010b",
+            "targetPlatform": "linux-arm64",
+            "size": 4700834,
+            "publishedAt": "2026-05-01T04:48:45.917Z"
+        },
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/darwin-x64/2026.6.0/file/ms-python.debugpy-2026.6.0@darwin-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "7a87aeba6a4dc1f46cfb8e6d457e53256c80b5be75a1781d51d3e0ad5dbb1574",
+            "targetPlatform": "darwin-x64",
+            "size": 4700834,
+            "publishedAt": "2026-05-01T04:48:50.216Z"
+        },
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/darwin-arm64/2026.6.0/file/ms-python.debugpy-2026.6.0@darwin-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "3425b5251b0f0642b569e64397effe72ab141d138abd966b567041baa5609b4b",
+            "targetPlatform": "darwin-arm64",
+            "size": 4700835,
+            "publishedAt": "2026-05-01T04:48:48.461Z"
+        },
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/win32-x64/2026.6.0/file/ms-python.debugpy-2026.6.0@win32-x64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "f4a8ba033acc9a1e14bf53f124d8d0848318702bbb161f2a5e47ae3d3d756a67",
+            "targetPlatform": "win32-x64",
+            "size": 4700834,
+            "publishedAt": "2026-05-01T04:48:51.834Z"
+        },
+        {
+            "version": "2026.6.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.92.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/debugpy/win32-arm64/2026.6.0/file/ms-python.debugpy-2026.6.0@win32-arm64.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "44a161a79f97f35177cfeefb1aeb54efa0c296b8fac7879f4b7019e9e06ab224",
+            "targetPlatform": "win32-arm64",
+            "size": 4700835,
+            "publishedAt": "2026-05-01T04:48:53.029Z"
+        }
+    ]
+}
