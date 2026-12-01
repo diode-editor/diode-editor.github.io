@@ -2161,6 +2161,43 @@
             }
         },
         {
+            "id": "vscjava.vscode-gradle",
+            "publisher": "vscjava",
+            "name": "vscode-gradle",
+            "displayName": "Gradle for Java",
+            "description": "Manage Gradle Projects, run Gradle tasks and provide better Gradle file authoring experience in VS Code",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Other"
+            ],
+            "tags": [
+                "java",
+                "gradle",
+                "compile",
+                "build",
+                "tasks"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "The Gradle view (View: Show Gradle): Gradle Projects lists the projects with their Tasks by group and their Dependencies",
+                    "Run Task from the tree, its context menu or Tasks: Run Task, with the output in the task's own terminal",
+                    "Run Task With Args; Gradle: Run a Gradle Build runs any task line, such as build --info",
+                    "Recent Tasks; Pin Task / Pin Task With Args into Pinned Tasks",
+                    "The Gradle Daemons view: running daemons with their status, Stop Daemon, Refresh Daemon Status",
+                    "build.gradle: syntax highlighting and completion from the Gradle language server (dependencies, repositories, plugin extensions)",
+                    "Gradle: Find Gradle Task reveals the picked task in the tree"
+                ]
+            },
+            "latest": {
+                "version": "3.18.0",
+                "engines": {
+                    "vscode": "^1.76.0"
+                }
+            }
+        },
+        {
             "id": "vscjava.vscode-java-debug",
             "publisher": "vscjava",
             "name": "vscode-java-debug",

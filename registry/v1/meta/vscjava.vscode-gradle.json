@@ -1,0 +1,52 @@
+{
+    "schemaVersion": 1,
+    "id": "vscjava.vscode-gradle",
+    "publisher": "vscjava",
+    "name": "vscode-gradle",
+    "displayName": "Gradle for Java",
+    "description": "Manage Gradle Projects, run Gradle tasks and provide better Gradle file authoring experience in VS Code",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages",
+        "Other"
+    ],
+    "tags": [
+        "java",
+        "gradle",
+        "compile",
+        "build",
+        "tasks"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "The Gradle view (View: Show Gradle): Gradle Projects lists the projects with their Tasks by group and their Dependencies",
+            "Run Task from the tree, its context menu or Tasks: Run Task, with the output in the task's own terminal",
+            "Run Task With Args; Gradle: Run a Gradle Build runs any task line, such as build --info",
+            "Recent Tasks; Pin Task / Pin Task With Args into Pinned Tasks",
+            "The Gradle Daemons view: running daemons with their status, Stop Daemon, Refresh Daemon Status",
+            "build.gradle: syntax highlighting and completion from the Gradle language server (dependencies, repositories, plugin extensions)",
+            "Gradle: Find Gradle Task reveals the picked task in the tree"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-gradle",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-gradle#readme",
+    "readme": "# Gradle for Java\n\nMicrosoft's Gradle extension: the Gradle view lists your projects, tasks and dependencies, runs tasks in the integrated terminal, keeps recent and pinned tasks, shows the running Gradle daemons, and the bundled Gradle language server highlights and completes `build.gradle`.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## Requirements\n\n- **A JDK 17 or newer** found through `JAVA_HOME`, `java.jdt.ls.java.home` or `java` on `PATH`: the extension's Gradle server and language server are Java programs, and Gradle runs your build on it.\n- **A Gradle project** opened as a folder: the Gradle wrapper (`gradlew`) at the root, or a `build.gradle` / `settings.gradle`. With the wrapper the distribution is downloaded into `~/.gradle` on first use; without it set `gradle.gradleHome` or `gradle.version`.\n- **`GRADLE_USER_HOME` users**: the language server looks for the Gradle API in `~/.gradle`, not in `GRADLE_USER_HOME`. Set `java.import.gradle.user.home` to the same directory, or `build.gradle` completion offers only the project's plugin extensions.\n\n## What works in Diode\n\nThe Gradle view in the sidebar (**View: Show Gradle** in the command palette): Gradle Projects with the tasks by group and the dependencies, Run Task from the tree or Tasks: Run Task, Run Task With Args, Gradle: Run a Gradle Build, Recent Tasks, pinned tasks, Gradle: Find Gradle Task, and the Gradle Daemons view with Stop Daemon. `build.gradle` gets syntax highlighting and completion from the Gradle language server.\n\n## Known extension behavior\n\n- The number after a task in Recent Tasks stays `(0)`: the extension files a task terminal under the task name and looks it up under the task id, the same in VS Code.\n- Gradle: Find Gradle Task, and the focus on a task that starts, reveal it only once its group has been expanded in the tree: the extension's `getParent` skips the Tasks row, the same in VS Code.\n",
+    "versions": [
+        {
+            "version": "3.18.0",
+            "engines": {
+                "vscode": "^1.76.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/vscjava/vscode-gradle/3.18.0/file/vscjava.vscode-gradle-3.18.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "a0466d8e44b873d2a4e83155d4b7b68d4ff7d989a618f2f54513ae9d7c686dfa",
+            "size": 33041439,
+            "publishedAt": "2026-07-07T04:55:51.340Z"
+        }
+    ]
+}
