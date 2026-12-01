@@ -1,0 +1,55 @@
+{
+    "schemaVersion": 1,
+    "id": "streetsidesoftware.code-spell-checker",
+    "publisher": "streetsidesoftware",
+    "name": "code-spell-checker",
+    "displayName": "Code Spell Checker",
+    "description": "Spelling checker for source code",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Linters",
+        "Other"
+    ],
+    "tags": [
+        "spell",
+        "checker",
+        "spelling",
+        "spellchecker"
+    ],
+    "support": {
+        "level": "partial",
+        "works": [
+            "Spelling mistakes in Markdown and text, and in comments and strings of code, as an undercurl, a line in Problems and a hover (\"greting\": Unknown word)",
+            "Quick fixes: the suggested replacements and Add to workspace settings, user settings or cspell.json",
+            "Spell: Spelling Suggestions..., Go to Next / Previous Spelling Issue, Add Word to Workspace Dictionary from the command palette",
+            "The Spell Checker panel: the Spelling Issues tree (by file) and the Words with Issues tree",
+            "Spell: Disable / Enable Spell Checking For Workspace"
+        ],
+        "limits": [
+            "Needs Diode 0.21.1 or newer: older versions fail to activate the extension, and the Spell Checker panel trees stay empty",
+            "The Spell Checker Info view, Show Spell Checker Configuration Info and the settings page of the extension are webviews, which Diode does not have: they show nothing",
+            "Notebook cells are not checked: Diode has no notebooks"
+        ]
+    },
+    "repository": "https://github.com/streetsidesoftware/vscode-spell-checker",
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://streetsidesoftware.github.io/vscode-spell-checker",
+    "readme": "# Code Spell Checker\n\nA spelling checker for source code built on [CSpell](https://cspell.org): it checks Markdown and text files and the comments, strings and identifiers of code (camelCase is split into words), marks unknown words with an undercurl and a line in Problems, and offers the replacements as quick fixes. The dictionaries for English and for the common programming languages ship inside the extension, nothing else to install.\n\nRequirements:\n\n- **Diode 0.21.1 or newer.** Older Diode binaries fail to activate the extension.\n\nKnown behavior:\n\n- **Where an added word goes.** The quick fix lists every target: workspace settings, user settings and, when the project has one, `cspell.json`. **Spell: Add Word to Workspace Dictionary** writes to a custom dictionary of the workspace and, without one, to the workspace settings (`cSpell.words`) - as in VS Code. To fill `cspell.json`, use its quick fix or **Spell: Add Word to CSpell Configuration**.\n- **The Spelling Issues tree** lists the files visible in editors, as in VS Code: a file in a background tab shows up when its tab is shown.\n- **No info view.** The Spell Checker Info view and **Show Spell Checker Configuration Info** are webviews, which a terminal editor does not have. Configure the checker in `cspell.json` or in the `cSpell.*` settings.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "4.10.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.104.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/streetsidesoftware/code-spell-checker/4.10.0/file/streetsidesoftware.code-spell-checker-4.10.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "0b587a38c4c78887a782158f727bbdaddfab2deae3ce0d80efbab40d56475638",
+            "size": 3195172,
+            "publishedAt": "2026-10-15T06:15:26.648412Z"
+        }
+    ]
+}
