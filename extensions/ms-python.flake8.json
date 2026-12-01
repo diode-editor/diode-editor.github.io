@@ -1,0 +1,45 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-python.flake8",
+    "publisher": "ms-python",
+    "name": "flake8",
+    "displayName": "Flake8",
+    "description": "Linting support for Python files using Flake8.",
+    "kind": "proxy-openvsx",
+    "categories": ["Programming Languages", "Linters"],
+    "tags": ["python", "linting", "flake8"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Flake8 problems (F401 unused import, E501 line too long, …) as squiggles and in Problems, on open and on save",
+            "flake8.args, e.g. [\"--ignore=F401\"]; the server restarts on a settings change",
+            "A .flake8 / setup.cfg / tox.ini in the workspace root (max-line-length, ignore, …)",
+            "Quick fix Flake8: Run document formatting for whitespace errors (E2xx), with a Python formatter installed",
+            "Flake8: Restart Server from the command palette; logs in Output → Flake8",
+            "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+        ],
+        "limits": [
+            "No Jupyter notebooks: Diode has no notebook editor, so the notebook cell linting of the extension stays idle"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-flake8",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-flake8",
+    "readme": "# Flake8\n\nPython linting with [flake8](https://flake8.pycqa.org): pyflakes, pycodestyle and mccabe problems as squiggles and in Problems, with `flake8.args` (`--ignore=…`, `--max-line-length=…`), `flake8.severity`, and the `.flake8` / `setup.cfg` / `tox.ini` of the workspace respected. flake8 7.3.0 and the linter's language server are bundled inside the extension (`flake8.importStrategy: useBundled`); `fromEnvironment` uses the flake8 of the selected environment instead.\n\nRequirements:\n\n- **Python 3.9 or newer on the machine.** The bundled flake8 runs on the interpreter the Python extension (`ms-python.python`, installed with it) selects; with no virtual environment that is the `python3` on `PATH`. Another interpreter: `flake8.interpreter` or Python: Select Interpreter.\n- **The whitespace quick fix formats the document.** Flake8: Run document formatting calls Format Document, so it needs a Python formatter, such as Black Formatter or Ruff.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "2026.8.0",
+            "engines": {
+                "vscode": "^1.74.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-python/flake8/2026.8.0/file/ms-python.flake8-2026.8.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "fe3475937ccbd5c7dc9f5bb2ae9ca5afdcb2b2d3df247eaf9d3dba46c8e44908",
+            "size": 1221165,
+            "publishedAt": "2026-11-20T19:23:08.406Z"
+        }
+    ]
+}
