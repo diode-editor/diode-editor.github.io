@@ -1196,6 +1196,43 @@
             }
         },
         {
+            "id": "ms-python.flake8",
+            "publisher": "ms-python",
+            "name": "flake8",
+            "displayName": "Flake8",
+            "description": "Linting support for Python files using Flake8.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Linters"
+            ],
+            "tags": [
+                "python",
+                "linting",
+                "flake8"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Flake8 problems (F401 unused import, E501 line too long, …) as squiggles and in Problems, on open and on save",
+                    "flake8.args, e.g. [\"--ignore=F401\"]; the server restarts on a settings change",
+                    "A .flake8 / setup.cfg / tox.ini in the workspace root (max-line-length, ignore, …)",
+                    "Quick fix Flake8: Run document formatting for whitespace errors (E2xx), with a Python formatter installed",
+                    "Flake8: Restart Server from the command palette; logs in Output → Flake8",
+                    "The machine's python3 is picked up through the Python extension, no interpreter setting needed"
+                ],
+                "limits": [
+                    "No Jupyter notebooks: Diode has no notebook editor, so the notebook cell linting of the extension stays idle"
+                ]
+            },
+            "latest": {
+                "version": "2026.8.0",
+                "engines": {
+                    "vscode": "^1.74.0"
+                }
+            }
+        },
+        {
             "id": "ms-python.mypy-type-checker",
             "publisher": "ms-python",
             "name": "mypy-type-checker",
