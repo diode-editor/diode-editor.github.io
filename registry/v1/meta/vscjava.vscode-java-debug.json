@@ -1,0 +1,54 @@
+{
+    "schemaVersion": 1,
+    "id": "vscjava.vscode-java-debug",
+    "publisher": "vscjava",
+    "name": "vscode-java-debug",
+    "displayName": "Debugger for Java",
+    "description": "A lightweight Java debugger for Visual Studio Code",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Debuggers",
+        "Programming Languages",
+        "Other"
+    ],
+    "tags": [
+        "java",
+        "debug",
+        "debugging",
+        "debugger"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Run | Debug code lens above main(); Run Java and Debug Java in the editor's Run button menu",
+            "F5 without launch.json debugs the current main class: stops on breakpoints, VARIABLES shows the locals",
+            "Step Over with the CALL STACK and inline values in the editor",
+            "Conditional breakpoints; the Debug Console evaluates Java in the paused frame",
+            "Run Java runs the program without debugging in the integrated terminal"
+        ],
+        "limits": [
+            "The debugger's language model tools are ignored: Diode has no language models"
+        ]
+    },
+    "repository": "https://github.com/Microsoft/vscode-java-debug",
+    "license": "MIT",
+    "homepage": "https://github.com/Microsoft/vscode-java-debug/blob/master/README.md",
+    "readme": "# Debugger for Java\n\nMicrosoft's Java debugger, built on [Java Debug Server](https://github.com/Microsoft/java-debug), which runs inside the Java language server: launch or attach to a Java program, stop on breakpoints, step, inspect variables and evaluate expressions in the Debug Console.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## Requirements\n\n- **Language Support for Java by Red Hat** (`redhat.java`). The manifest does not declare it, but the debugger lives inside its language server: install it from the marketplace too (`diode --install-extension redhat.java`).\n- **A JDK** (17 or newer; 21 recommended) found through `JAVA_HOME`, `JDK_HOME` or `javac` on `PATH`. Red Hat's Java extension does not start without one, and the debugger runs your program with the project's JDK.\n- A Maven, Gradle or plain Java project opened as a folder.\n\n## What works in Diode\n\nThe **Run | Debug** code lens above every `main` method. **Run Java** and **Debug Java** in the editor's Run button menu (the arrow at the right of the tab bar). F5 with no `launch.json` debugs the current file's main class. Breakpoints and conditional breakpoints; VARIABLES and inline values; stepping through the CALL STACK; the Debug Console evaluates Java expressions in the paused frame. Run Java runs the program in the integrated terminal without debugging.\n\n## What does not\n\nThe language model tools the extension registers for AI agents are ignored: Diode has no language models.\n",
+    "versions": [
+        {
+            "version": "0.60.0",
+            "engines": {
+                "diode": ">=0.21.1",
+                "vscode": "^1.95.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/vscjava/vscode-java-debug/0.60.0/file/vscjava.vscode-java-debug-0.60.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "f09ebe358a7b08b3c17b21b8d8207b0649acad120eb6f1604dc4f15379f59d66",
+            "size": 3461057,
+            "publishedAt": "2026-10-15T03:47:51.514Z"
+        }
+    ]
+}

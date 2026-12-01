@@ -1584,7 +1584,7 @@
                 ],
                 "limits": [
                     "The formatter settings editor, documentation previews and the Change Signature dialog do not open: Diode has no webviews. Edit java.format.* in settings.json instead",
-                    "No debugging and no test running: Diode has no debugger and no Testing view"
+                    "No test running: Diode has no Testing view. Debugging comes with Debugger for Java (vscjava.vscode-java-debug)"
                 ]
             },
             "latest": {
@@ -2157,6 +2157,45 @@
                 "engines": {
                     "diode": ">=0.15.0",
                     "vscode": "^1.88.0"
+                }
+            }
+        },
+        {
+            "id": "vscjava.vscode-java-debug",
+            "publisher": "vscjava",
+            "name": "vscode-java-debug",
+            "displayName": "Debugger for Java",
+            "description": "A lightweight Java debugger for Visual Studio Code",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Debuggers",
+                "Programming Languages",
+                "Other"
+            ],
+            "tags": [
+                "java",
+                "debug",
+                "debugging",
+                "debugger"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Run | Debug code lens above main(); Run Java and Debug Java in the editor's Run button menu",
+                    "F5 without launch.json debugs the current main class: stops on breakpoints, VARIABLES shows the locals",
+                    "Step Over with the CALL STACK and inline values in the editor",
+                    "Conditional breakpoints; the Debug Console evaluates Java in the paused frame",
+                    "Run Java runs the program without debugging in the integrated terminal"
+                ],
+                "limits": [
+                    "The debugger's language model tools are ignored: Diode has no language models"
+                ]
+            },
+            "latest": {
+                "version": "0.60.0",
+                "engines": {
+                    "diode": ">=0.21.1",
+                    "vscode": "^1.95.0"
                 }
             }
         },
