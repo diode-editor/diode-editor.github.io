@@ -1,0 +1,42 @@
+{
+    "schemaVersion": 1,
+    "id": "christian-kohler.path-intellisense",
+    "publisher": "christian-kohler",
+    "name": "path-intellisense",
+    "displayName": "Path Intellisense",
+    "description": "Visual Studio Code plugin that autocompletes filenames",
+    "kind": "proxy-openvsx",
+    "categories": ["Other"],
+    "tags": [],
+    "repository": "https://github.com/ChristianKohler/PathIntellisense.git",
+    "license": "MIT",
+    "homepage": "https://github.com/ChristianKohler/PathIntellisense",
+    "readme": "# Path Intellisense\n\nCompletes file and folder names inside a string: type `\"./` in `import x from \"./` or `require(\"./`, pick a folder and type `/` to go on into it. In an import the file extension is left out (`path-intellisense.extensionOnImport` keeps it). `path-intellisense.mappings` adds your own prefixes, such as `{ \"@shared\": \"${workspaceFolder}/shared\" }`, and `compilerOptions.baseUrl` of `tsconfig.json` works as a mapping too.\n\nNo toolchain or other extension is needed.\n\nNotes for Diode:\n\n- **Needs Diode 0.22.1 or newer.** Earlier versions listed each file two or three times in JavaScript: the extension registers its provider for `javascript` and once more for all files, and only 0.22.1 asks the all-files one when no provider of the language answered, as VS Code does. They also missed `tsconfig.json`: the extension looks for `[tj]sconfig.json`, and their globs had no `[...]` sets.\n- **The built-in TypeScript offers paths too**, so in JavaScript and TypeScript each name shows twice. Turn TypeScript's off with `\"js/ts.suggest.paths\": false` (or `javascript.suggest.paths` / `typescript.suggest.paths`), the setting the extension's own readme suggests.\n- **In HTML** the built-in HTML server completes `src=\"./` itself (folders end in `/`), so the extension is not asked there, the same as in VS Code. In CSS and other files without path completion of their own the extension answers in any string, such as `url(\"./`.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "support": {
+        "level": "full",
+        "works": [
+            "Files and folders next to the file in `import x from \"./` and `require(\"./`, without the extension in an import",
+            "A picked folder and `/` go on into it",
+            "path-intellisense.mappings and tsconfig.json baseUrl as path prefixes",
+            "Any string in CSS and other files without path completion of their own",
+            "With js/ts.suggest.paths set to false, each name is offered once in JavaScript and TypeScript"
+        ]
+    },
+    "versions": [
+        {
+            "version": "2.8.0",
+            "engines": {
+                "vscode": "^1.43.0",
+                "diode": ">=0.22.1"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/christian-kohler/path-intellisense/2.8.0/file/christian-kohler.path-intellisense-2.8.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "a856e4436f4d9b4b03d581ec10f826fe79eeb6cb34f5eb9d5b013fd817aeb940",
+            "size": 222537,
+            "publishedAt": "2022-02-11T16:33:12.747139Z"
+        }
+    ]
+}
