@@ -724,6 +724,34 @@
             }
         },
         {
+            "id": "christian-kohler.path-intellisense",
+            "publisher": "christian-kohler",
+            "name": "path-intellisense",
+            "displayName": "Path Intellisense",
+            "description": "Visual Studio Code plugin that autocompletes filenames",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Other"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Files and folders next to the file in `import x from \"./` and `require(\"./`, without the extension in an import",
+                    "A picked folder and `/` go on into it",
+                    "path-intellisense.mappings and tsconfig.json baseUrl as path prefixes",
+                    "Any string in CSS and other files without path completion of their own",
+                    "With js/ts.suggest.paths set to false, each name is offered once in JavaScript and TypeScript"
+                ]
+            },
+            "latest": {
+                "version": "2.8.0",
+                "engines": {
+                    "diode": ">=0.22.1",
+                    "vscode": "^1.43.0"
+                }
+            }
+        },
+        {
             "id": "dbaeumer.vscode-eslint",
             "publisher": "dbaeumer",
             "name": "vscode-eslint",
