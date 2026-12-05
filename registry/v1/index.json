@@ -887,6 +887,7 @@
                     "Run | Debug code lens above main(); the debugger stops on breakpoints and VARIABLES shows the locals"
                 ],
                 "limits": [
+                    "The language server does not start on JDK 25: set `kotlin.java.home` to a JDK 11 to 21 (see the readme)",
                     "The language server and the debug adapter are not downloaded automatically: the extension's unpacking stalls on Node.js 26, which Diode runs extensions on. Download them by hand and set `kotlin.languageServer.path` and `kotlin.debugAdapter.path` (see the readme)",
                     "The first-start question closes by itself after a minute; unanswered, the extension turns its servers off in the user settings"
                 ]
