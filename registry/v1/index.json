@@ -861,6 +861,44 @@
             }
         },
         {
+            "id": "fwcd.kotlin",
+            "publisher": "fwcd",
+            "name": "kotlin",
+            "displayName": "Kotlin",
+            "description": "Code completion, debugging, linting and more",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Debuggers",
+                "Formatters",
+                "Linters"
+            ],
+            "tags": [
+                "kotlin",
+                "ide",
+                "debugger"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Highlighting of `.kt` and `.kts` files with the extension's grammar",
+                    "Diagnostics from kotlin-language-server in a Gradle project: an undercurl and a line in the Problems panel",
+                    "Hover with signatures, completion of members, go to definition (F12) into the project's other files",
+                    "Run | Debug code lens above main(); the debugger stops on breakpoints and VARIABLES shows the locals"
+                ],
+                "limits": [
+                    "The language server and the debug adapter are not downloaded automatically: the extension's unpacking stalls on Node.js 26, which Diode runs extensions on. Download them by hand and set `kotlin.languageServer.path` and `kotlin.debugAdapter.path` (see the readme)",
+                    "The first-start question closes by itself after a minute; unanswered, the extension turns its servers off in the user settings"
+                ]
+            },
+            "latest": {
+                "version": "0.2.36",
+                "engines": {
+                    "vscode": "^1.52.0"
+                }
+            }
+        },
+        {
             "id": "golang.go",
             "publisher": "golang",
             "name": "go",
