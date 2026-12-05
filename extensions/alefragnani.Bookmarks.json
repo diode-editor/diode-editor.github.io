@@ -1,0 +1,48 @@
+{
+    "schemaVersion": 1,
+    "id": "alefragnani.Bookmarks",
+    "publisher": "alefragnani",
+    "name": "Bookmarks",
+    "displayName": "Bookmarks",
+    "description": "Mark lines and jump to them",
+    "kind": "proxy-openvsx",
+    "categories": ["Other"],
+    "tags": ["bookmark", "sticky", "jump", "mark", "selection", "navigation", "multi-root ready"],
+    "support": {
+        "level": "full",
+        "works": [
+            "Bookmarks: Toggle (Ctrl+Alt+K) with the bookmark icon in the gutter",
+            "Bookmarks: Jump to Next / Jump to Previous (Ctrl+Alt+L / Ctrl+Alt+J), across files with bookmarks.navigateThroughAllFiles",
+            "The Bookmarks view in its own activity bar container: bookmarks grouped by file, a click on a row jumps to the line",
+            "Bookmarks: Toggle Labeled asks for a label shown in the view and in the lists; Edit Label and Delete in the context menu of a row",
+            "Bookmarks: List and List from All Files preview each line in the quick pick",
+            "Select Lines (a cursor on each bookmarked line), Clear, Clear from All Files, Export to a Markdown table",
+            "Bookmarks survive a restart: in the workspace state, or in .vscode/bookmarks.json with bookmarks.saveBookmarksInProject"
+        ],
+        "limits": [
+            "No context menu on the line numbers: Diode has none, so Add / Remove Bookmark at the clicked line are in the command palette only",
+            "What's New opens no page: it is a webview"
+        ]
+    },
+    "repository": "https://github.com/alefragnani/vscode-bookmarks",
+    "license": "GPL-3.0",
+    "homepage": "https://github.com/alefragnani/vscode-bookmarks/blob/master/README.md",
+    "readme": "# Bookmarks\n\nMark lines and jump to them: Bookmarks: Toggle (`Ctrl+Alt+K`) puts an icon in the gutter, Jump to Next / Jump to Previous (`Ctrl+Alt+L` / `Ctrl+Alt+J`) walk between bookmarks of the file or of all files, and the Bookmarks view in the activity bar lists them by file. A labeled bookmark (Bookmarks: Toggle Labeled) shows its label instead of the line. Bookmarks are kept in the workspace state, or in `.vscode/bookmarks.json` with `bookmarks.saveBookmarksInProject`.\n\nNo toolchain or other extension is needed.\n\nNotes for Diode:\n\n- **Needs Diode 0.22.1 or newer.** Earlier versions opened a second tab of the file on a click in the Bookmarks view, and the line previews of Bookmarks: List took the keys away from the quick pick.\n- **No line number context menu.** Diode has no context menu on the gutter, so the extension's Add Bookmark / Add Labeled Bookmark / Remove Bookmark at the clicked line are not shown; Toggle and Toggle Labeled at the caret do the same from the command palette or the keys.\n- **What's New is a webview**: Bookmarks: What's New opens no page in Diode.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "14.1.1",
+            "engines": {
+                "diode": ">=0.22.1",
+                "vscode": "^1.78.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/alefragnani/Bookmarks/14.1.1/file/alefragnani.Bookmarks-14.1.1.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "a32d1245aa4b9abf3042162d982704eb090c6545e0bd2b237b8e6d11db9fc393",
+            "size": 6136629,
+            "publishedAt": "2026-04-08T11:40:53.506Z"
+        }
+    ]
+}
