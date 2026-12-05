@@ -404,6 +404,49 @@
             }
         },
         {
+            "id": "alefragnani.Bookmarks",
+            "publisher": "alefragnani",
+            "name": "Bookmarks",
+            "displayName": "Bookmarks",
+            "description": "Mark lines and jump to them",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Other"
+            ],
+            "tags": [
+                "bookmark",
+                "sticky",
+                "jump",
+                "mark",
+                "selection",
+                "navigation",
+                "multi-root ready"
+            ],
+            "support": {
+                "level": "full",
+                "works": [
+                    "Bookmarks: Toggle (Ctrl+Alt+K) with the bookmark icon in the gutter",
+                    "Bookmarks: Jump to Next / Jump to Previous (Ctrl+Alt+L / Ctrl+Alt+J), across files with bookmarks.navigateThroughAllFiles",
+                    "The Bookmarks view in its own activity bar container: bookmarks grouped by file, a click on a row jumps to the line",
+                    "Bookmarks: Toggle Labeled asks for a label shown in the view and in the lists; Edit Label and Delete in the context menu of a row",
+                    "Bookmarks: List and List from All Files preview each line in the quick pick",
+                    "Select Lines (a cursor on each bookmarked line), Clear, Clear from All Files, Export to a Markdown table",
+                    "Bookmarks survive a restart: in the workspace state, or in .vscode/bookmarks.json with bookmarks.saveBookmarksInProject"
+                ],
+                "limits": [
+                    "No context menu on the line numbers: Diode has none, so Add / Remove Bookmark at the clicked line are in the command palette only",
+                    "What's New opens no page: it is a webview"
+                ]
+            },
+            "latest": {
+                "version": "14.1.1",
+                "engines": {
+                    "diode": ">=0.22.1",
+                    "vscode": "^1.78.0"
+                }
+            }
+        },
+        {
             "id": "arcticicestudio.nord-visual-studio-code",
             "publisher": "arcticicestudio",
             "name": "nord-visual-studio-code",
