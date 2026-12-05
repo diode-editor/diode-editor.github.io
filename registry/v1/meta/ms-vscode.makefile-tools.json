@@ -1,0 +1,58 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-vscode.makefile-tools",
+    "publisher": "ms-vscode",
+    "name": "makefile-tools",
+    "displayName": "Makefile Tools",
+    "description": "Provide makefile support in VS Code: C/C++ IntelliSense, build, debug/run.",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Programming Languages",
+        "Debuggers",
+        "Other"
+    ],
+    "tags": [
+        "C",
+        "C++",
+        "IntelliSense",
+        "Microsoft",
+        "Makefile"
+    ],
+    "support": {
+        "level": "partial",
+        "works": [
+            "Configure on open: the extension asks once whether to configure the workspace, then runs make's dry-run and parses it for build and launch targets",
+            "Makefile: Configure and Makefile: Clean Configure, with the log in Output → Makefile tools",
+            "The Makefile view: Project Outline with the configuration, the build and launch targets, the makefile, make and the build log",
+            "Set the current build configuration (makefile.configurations), the target to be built and the launch configuration in a quick pick",
+            "Makefile: Build the current target and Clean and build the current target, in the integrated terminal, saving open files first; with problemMatchers in a configuration, compiler errors land in the Problems panel",
+            "Makefile: Run the selected binary target in the terminal, building it first",
+            "makefile.compileCommandsPath writes compile_commands.json for clangd"
+        ],
+        "limits": [
+            "Debugging a target needs a C/C++ debugger extension: the extension starts cppdbg from Microsoft C/C++, which is not on Open VSX",
+            "IntelliSense through the C/C++ configuration provider needs Microsoft C/C++ too; use makefile.compileCommandsPath with clangd instead"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-makefile-tools",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-makefile-tools",
+    "readme": "# Makefile Tools\n\nMicrosoft's Makefile extension: reads a project's `Makefile` through make's dry-run, lists its build and launch targets, builds the selected target and runs the binary.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## Requirements\n\n- **GNU Make** on `PATH` (or `makefile.makePath`).\n- **A C/C++ compiler** your `Makefile` calls: GCC or Clang.\n\n## What works in Diode\n\nOn opening a folder with a `Makefile` the extension asks whether to configure it; **Yes** runs `make --dry-run` and finds the targets. The **Makefile** view in the sidebar shows Project Outline: the configuration, the build and launch targets, the makefile, make and the build log. **Makefile: Set the current build configuration** picks one of `makefile.configurations`, **Makefile: Set the target to be built by make** and **Makefile: Set the make launch configuration** pick from the targets found. **Makefile: Build the current target** runs make in the integrated terminal, saving open files first. **Makefile: Run the selected binary target in the terminal** builds it and runs it.\n\nCompiler errors reach the Problems panel when the configuration names a problem matcher, as in VS Code:\n\n```json\n\"makefile.configurations\": [\n    { \"name\": \"Debug\", \"makeArgs\": [\"CFLAGS=-g\"], \"problemMatchers\": [\"$gcc\"] }\n]\n```\n\nFor C/C++ IntelliSense install `llvm-vs-code-extensions.vscode-clangd` and set `\"makefile.compileCommandsPath\": \"${workspaceFolder}/compile_commands.json\"`: Configure writes the file, clangd reads it.\n\nThe extension has no status bar buttons in this version: the configuration and targets live in the Makefile view.\n\n## Not in Diode\n\n- **Debug** needs a C/C++ debugger extension: the extension starts `cppdbg` from Microsoft C/C++, which is not on Open VSX.\n- **IntelliSense through the C/C++ configuration provider** needs Microsoft C/C++ as well; use `compile_commands.json` with clangd instead.\n",
+    "versions": [
+        {
+            "version": "0.12.17",
+            "engines": {
+                "diode": ">=0.22.1",
+                "vscode": "^1.74.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-vscode/makefile-tools/0.12.17/file/ms-vscode.makefile-tools-0.12.17.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "7211f263328d129c983105f5e296d0fddf56282fb5416b66f2229ee8cf195962",
+            "size": 449893,
+            "publishedAt": "2025-02-26T03:43:40.549Z"
+        }
+    ]
+}

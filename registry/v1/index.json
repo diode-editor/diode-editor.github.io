@@ -1499,6 +1499,49 @@
             }
         },
         {
+            "id": "ms-vscode.makefile-tools",
+            "publisher": "ms-vscode",
+            "name": "makefile-tools",
+            "displayName": "Makefile Tools",
+            "description": "Provide makefile support in VS Code: C/C++ IntelliSense, build, debug/run.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Programming Languages",
+                "Debuggers",
+                "Other"
+            ],
+            "tags": [
+                "C",
+                "C++",
+                "IntelliSense",
+                "Microsoft",
+                "Makefile"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Configure on open: the extension asks once whether to configure the workspace, then runs make's dry-run and parses it for build and launch targets",
+                    "Makefile: Configure and Makefile: Clean Configure, with the log in Output → Makefile tools",
+                    "The Makefile view: Project Outline with the configuration, the build and launch targets, the makefile, make and the build log",
+                    "Set the current build configuration (makefile.configurations), the target to be built and the launch configuration in a quick pick",
+                    "Makefile: Build the current target and Clean and build the current target, in the integrated terminal, saving open files first; with problemMatchers in a configuration, compiler errors land in the Problems panel",
+                    "Makefile: Run the selected binary target in the terminal, building it first",
+                    "makefile.compileCommandsPath writes compile_commands.json for clangd"
+                ],
+                "limits": [
+                    "Debugging a target needs a C/C++ debugger extension: the extension starts cppdbg from Microsoft C/C++, which is not on Open VSX",
+                    "IntelliSense through the C/C++ configuration provider needs Microsoft C/C++ too; use makefile.compileCommandsPath with clangd instead"
+                ]
+            },
+            "latest": {
+                "version": "0.12.17",
+                "engines": {
+                    "diode": ">=0.22.1",
+                    "vscode": "^1.74.0"
+                }
+            }
+        },
+        {
             "id": "mvllow.rose-pine",
             "publisher": "mvllow",
             "name": "rose-pine",
