@@ -1413,6 +1413,52 @@
             }
         },
         {
+            "id": "ms-vscode.cmake-tools",
+            "publisher": "ms-vscode",
+            "name": "cmake-tools",
+            "displayName": "CMake Tools",
+            "description": "Extended CMake support in Visual Studio Code",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Other",
+                "Debuggers",
+                "Programming Languages"
+            ],
+            "tags": [
+                "cmake",
+                "tools",
+                "build",
+                "c++",
+                "native",
+                "syntaxes"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Kits: Scan for Kits finds the compilers on PATH, Select a Kit picks one in a quick pick",
+                    "CMake: Configure into build/, with the cmake output in Output → CMake/Build",
+                    "CMake: Build (F7) with the compiler's errors and warnings in the Problems panel; saving open files first",
+                    "CMake: Run Without Debugging runs the target in the integrated terminal",
+                    "The CMake view: Project Status (folder, kit, variant, build and launch targets), Project Outline with the targets and their sources, Pinned Commands",
+                    "The Build and Launch buttons in the status bar",
+                    "CMake: Run Tests (CTest) and the CTest tests in the Testing view",
+                    "Syntax highlighting of CMakeLists.txt, *.cmake and CMakeCache.txt"
+                ],
+                "limits": [
+                    "Edit CMake Cache (UI) is a webview and does not open; Edit CMake Cache opens CMakeCache.txt as text",
+                    "Run Tests with Coverage: test coverage is not supported in Diode",
+                    "Debugging a target needs a C/C++ debugger extension: Microsoft C/C++ (cppdbg) is not on Open VSX"
+                ]
+            },
+            "latest": {
+                "version": "1.25.10",
+                "engines": {
+                    "diode": ">=0.22.1",
+                    "vscode": "^1.88.0"
+                }
+            }
+        },
+        {
             "id": "ms-vscode.js-debug",
             "publisher": "ms-vscode",
             "name": "js-debug",

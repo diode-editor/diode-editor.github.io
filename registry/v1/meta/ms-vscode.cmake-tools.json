@@ -1,0 +1,61 @@
+{
+    "schemaVersion": 1,
+    "id": "ms-vscode.cmake-tools",
+    "publisher": "ms-vscode",
+    "name": "cmake-tools",
+    "displayName": "CMake Tools",
+    "description": "Extended CMake support in Visual Studio Code",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Other",
+        "Debuggers",
+        "Programming Languages"
+    ],
+    "tags": [
+        "cmake",
+        "tools",
+        "build",
+        "c++",
+        "native",
+        "syntaxes"
+    ],
+    "support": {
+        "level": "partial",
+        "works": [
+            "Kits: Scan for Kits finds the compilers on PATH, Select a Kit picks one in a quick pick",
+            "CMake: Configure into build/, with the cmake output in Output → CMake/Build",
+            "CMake: Build (F7) with the compiler's errors and warnings in the Problems panel; saving open files first",
+            "CMake: Run Without Debugging runs the target in the integrated terminal",
+            "The CMake view: Project Status (folder, kit, variant, build and launch targets), Project Outline with the targets and their sources, Pinned Commands",
+            "The Build and Launch buttons in the status bar",
+            "CMake: Run Tests (CTest) and the CTest tests in the Testing view",
+            "Syntax highlighting of CMakeLists.txt, *.cmake and CMakeCache.txt"
+        ],
+        "limits": [
+            "Edit CMake Cache (UI) is a webview and does not open; Edit CMake Cache opens CMakeCache.txt as text",
+            "Run Tests with Coverage: test coverage is not supported in Diode",
+            "Debugging a target needs a C/C++ debugger extension: Microsoft C/C++ (cppdbg) is not on Open VSX"
+        ]
+    },
+    "repository": "https://github.com/microsoft/vscode-cmake-tools",
+    "license": "MIT",
+    "homepage": "https://github.com/microsoft/vscode-cmake-tools",
+    "readme": "# CMake Tools\n\nMicrosoft's CMake extension: picks a compiler kit, configures and builds CMake projects, runs their targets and CTest tests, and shows the project's targets in the CMake view.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## Requirements\n\n- **CMake** on `PATH` (or `cmake.cmakePath`).\n- **A C/C++ compiler**: GCC or Clang. On first open the extension asks for a kit; **[Scan for kits]** finds the compilers on `PATH`.\n- A build tool: Ninja when it is installed, otherwise Unix Makefiles.\n\n## What works in Diode\n\nSelect a Kit and Scan for Kits, CMake: Configure (the output is in Output → CMake/Build), CMake: Build (`F7`) with compiler errors in the Problems panel, CMake: Run Without Debugging in the integrated terminal, CMake: Run Tests with the CTest tests in the Testing view. The CMake view in the sidebar shows Project Status, Project Outline with the targets, and Pinned Commands; the status bar has the Build and Launch buttons. `CMakeLists.txt` and `*.cmake` are highlighted.\n\nFor C/C++ IntelliSense install `llvm-vs-code-extensions.vscode-clangd`: the extension writes `build/compile_commands.json`, which clangd reads.\n\n## Not in Diode\n\n- **Edit CMake Cache (UI)** is a webview and does not open; **Edit CMake Cache** opens `CMakeCache.txt` as text.\n- **Run Tests with Coverage**: Diode has no test coverage.\n- **Debug** (`Shift+F5`) needs a C/C++ debugger extension. Microsoft C/C++ (`cppdbg`) is not on Open VSX.\n",
+    "versions": [
+        {
+            "version": "1.25.10",
+            "engines": {
+                "diode": ">=0.22.1",
+                "vscode": "^1.88.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/ms-vscode/cmake-tools/1.25.10/file/ms-vscode.cmake-tools-1.25.10.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "047d252153bfb8e21b42f1da2d057e2c9d4d15696abf5f192697211b80edcee0",
+            "size": 6924584,
+            "publishedAt": "2026-11-11T03:42:09.101Z"
+        }
+    ]
+}
