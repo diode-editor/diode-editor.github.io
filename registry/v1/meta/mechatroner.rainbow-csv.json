@@ -1,0 +1,56 @@
+{
+    "schemaVersion": 1,
+    "id": "mechatroner.rainbow-csv",
+    "publisher": "mechatroner",
+    "name": "rainbow-csv",
+    "displayName": "Rainbow CSV",
+    "description": "Highlight CSV and TSV files, Run SQL-like queries",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Data Science",
+        "Other",
+        "Programming Languages"
+    ],
+    "tags": [
+        "csv",
+        "tsv",
+        "highlight"
+    ],
+    "support": {
+        "level": "partial",
+        "works": [
+            "Each column of a CSV, TSV, semicolon- or pipe-separated file in its own color",
+            "The separator is detected on open: a file of 10 lines or more with semicolons or pipes becomes CSV (semicolon) or CSV (pipe)",
+            "Column name and number of the field under the cursor, in the status bar and in Show Hover",
+            "CSV Lint: the status bar item turns red on a record with a different number of fields (the color needs Diode 0.22.1 or newer)",
+            "Align and Shrink rewrite the table; Virtual Align pads the columns without editing the file",
+            "Column edit: a cursor in every field of the column",
+            "Set virtual header, Set header line, Go to column, Copy for Excel and in Markdown format"
+        ],
+        "limits": [
+            "RBQL queries and Set rainbow separator (the dialect picker) are webviews: nothing opens; another separator comes only from autodetection",
+            "The CSV Lint message and the column info are status bar tooltips, which Diode does not show; the icon (error, warning or check) and its color carry the verdict",
+            "Column tracking draws a border around the column, which a terminal cell cannot show"
+        ]
+    },
+    "repository": "https://github.com/mechatroner/vscode_rainbow_csv",
+    "license": "MIT",
+    "homepage": "https://github.com/mechatroner/vscode_rainbow_csv#readme",
+    "readme": "# Rainbow CSV\n\nColors every column of a CSV or TSV file in its own color, checks the table with CSV Lint, aligns and shrinks columns, and edits a whole column at once. Files with semicolons or pipes as separators are detected on open (`rainbow_csv.autodetect_separators`, from 10 lines up).\n\nNo toolchain or other extension is needed.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## What works in Diode\n\n- **Rainbow columns** in `.csv`, `.tsv` and the detected dialects CSV (semicolon) and CSV (pipe).\n- **Column info**: the status bar shows the column number and its header name for the field under the cursor; the **Show Hover** command shows it at the cursor. Diode shows hovers by command, not on mouse over.\n- **CSV Lint** (the `CSVLint` item in the status bar, or **Rainbow CSV: CSV Lint**): an error icon on a record with a different number of fields or inconsistent quotes, a check mark on a clean table. The item turns red, yellow or green with **Diode 0.22.1 or newer**; earlier versions show the icon only.\n- **Align CSV Columns with whitespaces** and **Shrink CSV table** rewrite the file; **Virtual Align** pads the columns with inlay hints and leaves the file alone.\n- **Column edit - Before / After / Selection**, **Set virtual header**, **Set header line**, **Go to column**, **Copy for Excel / Sheets export**, **Copy in Markdown table format**.\n\n## Not in Diode\n\n- **RBQL Query** and **Set rainbow separator** open webview panels, which Diode does not have. A file with another separator is colored only when autodetection recognizes it.\n- **Tooltips** of the status bar items: the CSV Lint message (which record has how many fields) and the full column info are not shown.\n- **Toggle Column Tracking** outlines the column with a border, which a terminal cell cannot draw.\n",
+    "versions": [
+        {
+            "version": "3.24.1",
+            "engines": {
+                "vscode": "^1.95.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/mechatroner/rainbow-csv/3.24.1/file/mechatroner.rainbow-csv-3.24.1.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "0ecb7da3fb2a54517cd41fce8e858d6276ea8523bed6fbfd64d5ed281bd7514a",
+            "size": 880552,
+            "publishedAt": "2026-03-01T03:14:35.623Z"
+        }
+    ]
+}

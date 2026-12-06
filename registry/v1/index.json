@@ -1234,6 +1234,47 @@
             }
         },
         {
+            "id": "mechatroner.rainbow-csv",
+            "publisher": "mechatroner",
+            "name": "rainbow-csv",
+            "displayName": "Rainbow CSV",
+            "description": "Highlight CSV and TSV files, Run SQL-like queries",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Data Science",
+                "Other",
+                "Programming Languages"
+            ],
+            "tags": [
+                "csv",
+                "tsv",
+                "highlight"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Each column of a CSV, TSV, semicolon- or pipe-separated file in its own color",
+                    "The separator is detected on open: a file of 10 lines or more with semicolons or pipes becomes CSV (semicolon) or CSV (pipe)",
+                    "Column name and number of the field under the cursor, in the status bar and in Show Hover",
+                    "CSV Lint: the status bar item turns red on a record with a different number of fields (the color needs Diode 0.22.1 or newer)",
+                    "Align and Shrink rewrite the table; Virtual Align pads the columns without editing the file",
+                    "Column edit: a cursor in every field of the column",
+                    "Set virtual header, Set header line, Go to column, Copy for Excel and in Markdown format"
+                ],
+                "limits": [
+                    "RBQL queries and Set rainbow separator (the dialect picker) are webviews: nothing opens; another separator comes only from autodetection",
+                    "The CSV Lint message and the column info are status bar tooltips, which Diode does not show; the icon (error, warning or check) and its color carry the verdict",
+                    "Column tracking draws a border around the column, which a terminal cell cannot show"
+                ]
+            },
+            "latest": {
+                "version": "3.24.1",
+                "engines": {
+                    "vscode": "^1.95.0"
+                }
+            }
+        },
+        {
             "id": "meta.pyrefly",
             "publisher": "meta",
             "name": "pyrefly",
