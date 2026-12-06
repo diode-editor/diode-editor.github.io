@@ -1,0 +1,46 @@
+{
+    "schemaVersion": 1,
+    "id": "vscjava.vscode-java-test",
+    "publisher": "vscjava",
+    "name": "vscode-java-test",
+    "displayName": "Test Runner for Java",
+    "description": "Run and debug JUnit or TestNG test cases.",
+    "kind": "proxy-openvsx",
+    "categories": ["Testing"],
+    "tags": ["java", "test", "junit", "testng", "debug"],
+    "support": {
+        "level": "partial",
+        "works": [
+            "The Testing view lists the projects, packages, test classes and test methods of a Maven or Gradle project",
+            "Run a test, a class or all tests: passed and failed icons with durations, the failure message and stack in Test Results, actual != expected after the failing line",
+            "The glyph left of the line numbers runs the test class or method on that line",
+            "Debug a test: stops on breakpoints, with VARIABLES and CALL STACK as in any Java debug session",
+            "Java: Go to Test and Java: Go to Test Subject jump between a class and its test"
+        ],
+        "limits": [
+            "Run Tests with Coverage is not offered: Diode has no test coverage yet",
+            "Extra run profiles from java.test.config cannot be picked from a menu: the default profile runs"
+        ]
+    },
+    "repository": "https://github.com/Microsoft/vscode-java-test",
+    "license": "MIT",
+    "homepage": "https://github.com/Microsoft/vscode-java-test",
+    "readme": "# Test Runner for Java\n\nMicrosoft's test runner for JUnit 4, JUnit 5 (Jupiter) and TestNG: it finds the tests of a Java project, lists them in the Testing view, and runs or debugs them through the Java language server and the Java debugger.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n\n## Requirements\n\n- **Language Support for Java by Red Hat** (`redhat.java`) and **Debugger for Java** (`vscjava.vscode-java-debug`). Both are declared dependencies: Diode installs them with this extension.\n- **A JDK** (17 or newer; 21 recommended) found through `JAVA_HOME`, `JDK_HOME` or `javac` on `PATH`. Red Hat's Java extension does not start without one, and the tests run on the project's JDK.\n- A Maven or Gradle project opened as a folder, with the test framework on its classpath (for example `org.junit.jupiter:junit-jupiter` in `test` scope). The build tool downloads it on the first import.\n\n## What works in Diode\n\nThe **Testing** view (**View: Show Testing**) shows the projects, packages, test classes and methods once the Java language server is ready. Run or debug everything from the view's title, one test from its row, or from the editor: the glyph left of the line numbers runs the class or method on that line, and **Test: Run Test at Cursor**, **Test: Debug Test at Cursor** and **Test: Run Tests in Current File** work from the palette. Results are icons and durations in the tree and the gutter; a failed assertion shows `actual != expected` after the failing line, and the **Test Results** panel shows the message and the stack trace. Debugging a test stops on breakpoints with the usual VARIABLES and CALL STACK. **Java: Go to Test** and **Java: Go to Test Subject** jump between a class and its test.\n\n## What does not\n\n**Run Tests with Coverage** is not offered: Diode has no test coverage yet. Extra run profiles from `java.test.config` cannot be picked from a menu: the default one runs.\n",
+    "versions": [
+        {
+            "version": "0.47.0",
+            "engines": {
+                "diode": ">=0.22.0",
+                "vscode": "^1.88.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/vscjava/vscode-java-test/0.47.0/file/vscjava.vscode-java-test-0.47.0.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "0fba1ecd2913f40185a8a91c0e5f342418b67dbe0516d813e0ae6b514c1fff99",
+            "size": 4914426,
+            "publishedAt": "2026-10-15T03:50:56.109Z"
+        }
+    ]
+}
