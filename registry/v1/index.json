@@ -955,7 +955,8 @@
                 "works": [
                     "Typing in the name of an opening tag renames its closing tag, and the other way round",
                     "Nested tags of the same name: only the edited pair changes",
-                    "HTML, XML and JSX; one Undo reverts both tags",
+                    "HTML, XML and JSX",
+                    "One Undo takes back a letter together with the rename of its pair (Diode 0.22.1 or newer)",
                     "auto-rename-tag.activationOnLanguage limits the languages it works in"
                 ]
             },
