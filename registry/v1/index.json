@@ -2513,6 +2513,45 @@
             }
         },
         {
+            "id": "vscjava.vscode-java-test",
+            "publisher": "vscjava",
+            "name": "vscode-java-test",
+            "displayName": "Test Runner for Java",
+            "description": "Run and debug JUnit or TestNG test cases.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Testing"
+            ],
+            "tags": [
+                "java",
+                "test",
+                "junit",
+                "testng",
+                "debug"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "The Testing view lists the projects, packages, test classes and test methods of a Maven or Gradle project",
+                    "Run a test, a class or all tests: passed and failed icons with durations, the failure message and stack in Test Results, actual != expected after the failing line",
+                    "The glyph left of the line numbers runs the test class or method on that line",
+                    "Debug a test: stops on breakpoints, with VARIABLES and CALL STACK as in any Java debug session",
+                    "Java: Go to Test and Java: Go to Test Subject jump between a class and its test"
+                ],
+                "limits": [
+                    "Run Tests with Coverage is not offered: Diode has no test coverage yet",
+                    "Extra run profiles from java.test.config cannot be picked from a menu: the default profile runs"
+                ]
+            },
+            "latest": {
+                "version": "0.47.0",
+                "engines": {
+                    "diode": ">=0.22.0",
+                    "vscode": "^1.88.0"
+                }
+            }
+        },
+        {
             "id": "vscjava.vscode-maven",
             "publisher": "vscjava",
             "name": "vscode-maven",
