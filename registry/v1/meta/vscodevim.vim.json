@@ -1,0 +1,56 @@
+{
+    "schemaVersion": 1,
+    "id": "vscodevim.vim",
+    "publisher": "vscodevim",
+    "name": "vim",
+    "displayName": "Vim",
+    "description": "Vim emulation: Normal, Insert and Visual modes, motions, operators, registers, Ex commands",
+    "kind": "proxy-openvsx",
+    "categories": [
+        "Other",
+        "Keymaps"
+    ],
+    "tags": [
+        "vim",
+        "vi",
+        "vscodevim"
+    ],
+    "support": {
+        "level": "full",
+        "works": [
+            "Starts in Normal mode: -- NORMAL -- in the status bar, a block caret (a bar in Insert)",
+            "Motions and operators: hjkl, w/b/e, gg/G, f/t, dd, yy and p, c, x, u and Ctrl+R, the . repeat, counts and registers",
+            "Insert mode (i, a, o, O) and back with Escape; Visual, Visual Line and Visual Block (v, V, Ctrl+V)",
+            "Ex commands: :w, :wa, :q, :q!, :e!, :s and :%s substitutions, :vsp",
+            "Search with / and ?, n and N, matches highlighted as you type",
+            "Scrolling: Ctrl+E/Y/D/U/F/B, zt/zz/zb"
+        ],
+        "limits": [
+            "Window and tab commands are not there yet: Ctrl+W h/j/k/l, :tabn, :tablast, :tabm and resizing splits do nothing",
+            "gj/gk, M and zh/zl/zH/zL (the cursorMove command) do nothing",
+            ":ls, :copen/:cn/:cp, :lopen, :vimgrep, :retab, gO and manual folds (zf/zd) need workbench views and commands Diode does not have",
+            "Relative line numbers (vim.smartRelativeLine) are not drawn"
+        ]
+    },
+    "repository": "https://github.com/VSCodeVim/Vim",
+    "license": "MIT",
+    "homepage": "https://github.com/VSCodeVim/Vim",
+    "readme": "# Vim\n\nVim emulation in the editor: Normal, Insert, Visual, Visual Line and Visual Block modes, motions, operators, text objects, registers, marks, macros, the `.` repeat, search and Ex commands. The mode is shown in the status bar (`-- NORMAL --`) and by the caret: a block in Normal and Visual, a bar in Insert.\n\nNo toolchain or other extension is needed.\n\nNotes for Diode:\n\n- **Needs Diode 0.22.2 or newer.** Earlier versions sent typed keys straight to the buffer, past the `type` command that Vim overrides, and missed commands Vim calls for `O`, `cc`, `:q!`, `:e!`, `gd` and scrolling (`Ctrl+E/Y/D/U`, `zt`/`zz`/`zb`).\n- **Windows and tabs**: `Ctrl+W h/j/k/l`, `:tabn`, `:tablast`, `:tabm` and split resizing call workbench commands Diode does not have yet. `:vsp` works.\n- **Display-line motions**: `gj`/`gk`, `M` and the horizontal scroll motions `zh`/`zl`/`zH`/`zL` do nothing yet.\n- **Not in Diode**: `:ls` (no picker of a group's editors), `:copen`/`:cn`/`:cp`, `:lopen`/`:lnext`, `:vimgrep`, `:retab`, `gO` and manual folds (`zf`/`zd`); relative line numbers with `vim.smartRelativeLine`.\n- **IME composition** does not exist in a terminal, so Vim's composition hooks never fire.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode.\n",
+    "versions": [
+        {
+            "version": "1.32.4",
+            "engines": {
+                "diode": ">=0.22.2",
+                "vscode": "^1.74.0"
+            },
+            "artifact": {
+                "type": "url",
+                "url": "https://open-vsx.org/api/vscodevim/vim/1.32.4/file/vscodevim.vim-1.32.4.vsix",
+                "origin": "openvsx"
+            },
+            "sha256": "0faab122afd25bc94f5ef9cf9678e64cbd554d6dc88fe87ffe11bba623814168",
+            "size": 772717,
+            "publishedAt": "2025-12-14T23:05:07.638Z"
+        }
+    ]
+}
