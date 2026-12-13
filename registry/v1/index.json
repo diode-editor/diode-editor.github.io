@@ -2649,12 +2649,12 @@
                     "Starts in Normal mode: -- NORMAL -- in the status bar, a block caret (a bar in Insert)",
                     "Motions and operators: hjkl, w/b/e, gg/G, f/t, dd, yy and p, c, x, u and Ctrl+R, the . repeat, counts and registers",
                     "Insert mode (i, a, o, O) and back with Escape; Visual, Visual Line and Visual Block (v, V, Ctrl+V)",
-                    "Ex commands: :w, :wa, :q, :q!, :e!, :s and :%s substitutions, :vsp",
+                    "Ex commands: :w, :wa, :q, :q!, :e!, :s and :%s substitutions",
+                    "Windows and tabs: :vsp, Ctrl+W h/j/k/l, :tabn, :tablast, :tabm, resizing splits",
                     "Search with / and ?, n and N, matches highlighted as you type",
                     "Scrolling: Ctrl+E/Y/D/U/F/B, zt/zz/zb"
                 ],
                 "limits": [
-                    "Window and tab commands are not there yet: Ctrl+W h/j/k/l, :tabn, :tablast, :tabm and resizing splits do nothing",
                     "gj/gk, M and zh/zl/zH/zL (the cursorMove command) do nothing",
                     ":ls, :copen/:cn/:cp, :lopen, :vimgrep, :retab, gO and manual folds (zf/zd) need workbench views and commands Diode does not have",
                     "Relative line numbers (vim.smartRelativeLine) are not drawn"
