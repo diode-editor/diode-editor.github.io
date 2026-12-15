@@ -816,6 +816,44 @@
             }
         },
         {
+            "id": "eamodio.gitlens",
+            "publisher": "eamodio",
+            "name": "gitlens",
+            "displayName": "GitLens — Git supercharged",
+            "description": "Git blame annotations, file history and revisions of a file, right in the editor.",
+            "kind": "proxy-openvsx",
+            "categories": [
+                "Other",
+                "SCM Providers"
+            ],
+            "tags": [
+                "gitlens",
+                "git",
+                "blame",
+                "log",
+                "annotation",
+                "multi-root ready"
+            ],
+            "support": {
+                "level": "partial",
+                "works": [
+                    "Blame of the current line after the line and in the status bar",
+                    "Blame and change marks in the gutter",
+                    "Open File at Revision: the file at a commit opens as a read-only tab named like `a.ts (1a2b3c4)` (Diode 0.22.2 or newer)"
+                ],
+                "limits": [
+                    "Webview views and panels do not open: Diode has no webviews. Commit Graph, Home, Launchpad, Commit Details, Inspect and Visual File History do nothing"
+                ]
+            },
+            "latest": {
+                "version": "19.7.0",
+                "engines": {
+                    "diode": ">=0.22.2",
+                    "vscode": "^1.101.0"
+                }
+            }
+        },
+        {
             "id": "enkia.tokyo-night",
             "publisher": "enkia",
             "name": "tokyo-night",
