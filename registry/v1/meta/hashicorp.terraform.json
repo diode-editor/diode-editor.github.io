@@ -18,13 +18,11 @@
         "hcl"
     ],
     "support": {
-        "level": "partial",
+        "level": "full",
         "works": [
             "Syntax highlighting for Terraform, tfvars, Terraform Stacks and test files",
-            "Hover, completion with provider schemas, go to definition (F12) and diagnostics in Problems from the bundled terraform-ls"
-        ],
-        "limits": [
-            "Sign-in to HCP Terraform is not supported yet"
+            "Hover, completion with provider schemas, go to definition (F12) and diagnostics in Problems from the bundled terraform-ls",
+            "Sign in to HCP Terraform (Accounts menu or the HCP Terraform view) and sign out through Accounts: Manage Accounts"
         ]
     },
     "repository": "https://github.com/hashicorp/vscode-terraform",
