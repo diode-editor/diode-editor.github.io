@@ -13,13 +13,11 @@
     "homepage": "https://github.com/hashicorp/vscode-terraform#readme",
     "readme": "# HashiCorp Terraform\n\nTerraform language support powered by the bundled `terraform-ls` language server: syntax highlighting, hover, completion with provider schemas, go to definition and diagnostics for `.tf` and `.tfvars` files.\n\nThis is the unmodified extension published on Open VSX, pinned to a specific version and verified to work in Diode. The extension ships platform-specific builds with the native `terraform-ls` binary inside; the registry entry carries one artifact per platform.\n",
     "support": {
-        "level": "partial",
+        "level": "full",
         "works": [
             "Syntax highlighting for Terraform, tfvars, Terraform Stacks and test files",
-            "Hover, completion with provider schemas, go to definition (F12) and diagnostics in Problems from the bundled terraform-ls"
-        ],
-        "limits": [
-            "Sign-in to HCP Terraform is not supported yet"
+            "Hover, completion with provider schemas, go to definition (F12) and diagnostics in Problems from the bundled terraform-ls",
+            "Sign in to HCP Terraform (Accounts menu or the HCP Terraform view) and sign out through Accounts: Manage Accounts"
         ]
     },
     "versions": [
